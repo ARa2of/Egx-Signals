@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-03",
+    "generated": "2026-12-04",
     "source": "EGX Signal Generator",
     "version": "v2.6",
     "description": "Structured signal data for AI agent consumption"
@@ -8,14 +8,14 @@
   "summary": {
     "total_stocks": 49,
     "recommendations": {
-      "Avoid": 17,
-      "Watch": 27,
+      "Avoid": 18,
+      "Watch": 26,
       "Buy": 3,
       "Strong Buy": 2
     },
-    "avg_score": 42.5,
+    "avg_score": 42.4,
     "min_score": 19.1,
-    "max_score": 76.2,
+    "max_score": 76.3,
     "buy_tickers": [
       "ARAB",
       "COPR",
@@ -49,8 +49,7 @@
       "TALM",
       "OLFI",
       "SIPC",
-      "MBSC",
-      "MBEG"
+      "MBSC"
     ],
     "avoid_tickers": [
       "ADIB",
@@ -69,13 +68,14 @@
       "ATQA",
       "ISMQ",
       "ADCI",
-      "ORAS"
+      "ORAS",
+      "MBEG"
     ]
   },
   "stocks": [
     {
       "ticker": "ADIB",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 46.49,
@@ -211,7 +211,7 @@
     },
     {
       "ticker": "SAUD",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 48.47,
@@ -352,7 +352,7 @@
     },
     {
       "ticker": "ARCC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 40.49,
@@ -370,7 +370,7 @@
       "price": {
         "current_egp": 67.09,
         "current_usd": 1.259,
-        "fair_value_egp": 499.9131,
+        "fair_value_egp": 500.1415,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
@@ -498,7 +498,7 @@
     },
     {
       "ticker": "MCQE",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 49.91,
@@ -644,10 +644,10 @@
     },
     {
       "ticker": "SCEM",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "No Buy votes, no Avoid — Watch",
-      "score": 54.55,
+      "score": 54.01,
       "score_breakdown": {
         "trend": 25.41,
         "macd": 0.0,
@@ -657,7 +657,7 @@
         "support": 0.0,
         "vwap": 3.2,
         "volume_profile": 5.4,
-        "intraday": 8.04
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 97.0,
@@ -742,13 +742,13 @@
         "entry_price": 97.0,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 92.344,
+        "stop_loss": 93.12,
         "tp1": 97.97,
         "tp2": 98.94,
         "tp3": 102.82,
-        "tp1_rr": 0.21,
-        "tp2_rr": 0.42,
-        "tp3_rr": 1.25
+        "tp1_rr": 0.25,
+        "tp2_rr": 0.5,
+        "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Watch",
@@ -758,12 +758,12 @@
         "high_price": 110.507
       },
       "intraday": {
-        "score": 53.6,
-        "volume_skew": 0.415,
-        "momentum": 47.1,
-        "vwap_score": 30.9,
-        "ad_signal": "bullish",
-        "ad_score": 0.4
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Time Exit)",
@@ -785,10 +785,10 @@
     },
     {
       "ticker": "AMER",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
-      "recommendation_basis": "Score 57.5 < tradeable floor 60 — Buy shown as Watch",
-      "score": 57.53,
+      "recommendation_basis": "Score 57.0 < tradeable floor 60 — Buy shown as Watch",
+      "score": 56.95,
       "score_breakdown": {
         "trend": 11.88,
         "macd": 4.81,
@@ -798,7 +798,7 @@
         "support": 3.56,
         "vwap": 4.8,
         "volume_profile": 5.4,
-        "intraday": 8.09
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 4.13,
@@ -883,13 +883,13 @@
         "entry_price": 4.13,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 3.782,
+        "stop_loss": 3.84,
         "tp1": 4.171,
         "tp2": 4.213,
         "tp3": 4.378,
-        "tp1_rr": 0.12,
-        "tp2_rr": 0.24,
-        "tp3_rr": 0.71
+        "tp1_rr": 0.14,
+        "tp2_rr": 0.28,
+        "tp3_rr": 0.85
       },
       "ml": {
         "signal": "Buy",
@@ -899,12 +899,12 @@
         "high_price": 4.372
       },
       "intraday": {
-        "score": 53.9,
-        "volume_skew": 0.412,
-        "momentum": 43.1,
-        "vwap_score": 61.3,
-        "ad_signal": "bearish",
-        "ad_score": -0.4
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Quick Exit)",
@@ -926,10 +926,10 @@
     },
     {
       "ticker": "ARAB",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Buy",
       "recommendation_basis": "1 Buy (Base), no Avoid among active voters — upgraded to Buy [EGX70 Bullish]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 76.05,
+      "score": 76.31,
       "score_breakdown": {
         "trend": 24.5,
         "macd": 7.51,
@@ -939,7 +939,7 @@
         "support": 0.0,
         "vwap": 6.4,
         "volume_profile": 7.2,
-        "intraday": 7.25
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 0.27,
@@ -1035,12 +1035,12 @@
         "high_price": 0.292
       },
       "intraday": {
-        "score": 48.3,
-        "volume_skew": 0.489,
-        "momentum": 17.2,
-        "vwap_score": 53.4,
-        "ad_signal": "neutral",
-        "ad_score": 0.0
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Trail Stop)",
@@ -1062,10 +1062,10 @@
     },
     {
       "ticker": "COPR",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Strong Buy",
       "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX100 Neutral]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 76.2,
+      "score": 75.45,
       "score_breakdown": {
         "trend": 24.05,
         "macd": 9.0,
@@ -1075,7 +1075,7 @@
         "support": 0.0,
         "vwap": 5.2,
         "volume_profile": 7.2,
-        "intraday": 8.25
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 0.474,
@@ -1181,12 +1181,12 @@
         "high_price": 0.581
       },
       "intraday": {
-        "score": 55.0,
-        "volume_skew": 0.527,
-        "momentum": 9.8,
-        "vwap_score": 53.8,
-        "ad_signal": "neutral",
-        "ad_score": 0
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Trail Stop)",
@@ -1208,7 +1208,7 @@
     },
     {
       "ticker": "ENGC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 38.33,
@@ -1226,7 +1226,7 @@
       "price": {
         "current_egp": 37.75,
         "current_usd": 0.6955,
-        "fair_value_egp": 85.3692,
+        "fair_value_egp": 114.017,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
@@ -1354,7 +1354,7 @@
     },
     {
       "ticker": "GGCC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 30.55,
@@ -1480,7 +1480,7 @@
     },
     {
       "ticker": "MASR",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 37.78,
@@ -1626,7 +1626,7 @@
     },
     {
       "ticker": "OBRI",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 37.58,
@@ -1772,10 +1772,10 @@
     },
     {
       "ticker": "OCDI",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Buy",
       "recommendation_basis": "1 Buy (Base), no Avoid among active voters — upgraded to Buy [EGX70 Bullish]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 66.49,
+      "score": 64.69,
       "score_breakdown": {
         "trend": 15.57,
         "macd": 7.81,
@@ -1785,7 +1785,7 @@
         "support": 0.0,
         "vwap": 6.4,
         "volume_profile": 5.4,
-        "intraday": 9.3
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 25.81,
@@ -1891,12 +1891,12 @@
         "high_price": 27.554
       },
       "intraday": {
-        "score": 62.0,
-        "volume_skew": 0.596,
-        "momentum": 37.8,
-        "vwap_score": 77.0,
-        "ad_signal": "neutral",
-        "ad_score": 0.0
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Trail Stop)",
@@ -1918,7 +1918,7 @@
     },
     {
       "ticker": "ORHD",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 47.47,
@@ -2054,7 +2054,7 @@
     },
     {
       "ticker": "PHDC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 27.31,
@@ -2185,7 +2185,7 @@
     },
     {
       "ticker": "RREI",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 32.01,
@@ -2316,7 +2316,7 @@
     },
     {
       "ticker": "ZMID",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 49.34,
@@ -2462,10 +2462,10 @@
     },
     {
       "ticker": "LCSW",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
-      "recommendation_basis": "Score 55.6 < tradeable floor 60 — Buy shown as Watch",
-      "score": 55.63,
+      "recommendation_basis": "Score 56.0 < tradeable floor 60 — Buy shown as Watch",
+      "score": 56.03,
       "score_breakdown": {
         "trend": 25.63,
         "macd": 0.0,
@@ -2475,7 +2475,7 @@
         "support": 0.0,
         "vwap": 3.2,
         "volume_profile": 7.2,
-        "intraday": 7.09
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 40.0,
@@ -2576,12 +2576,12 @@
         "high_price": 51.009
       },
       "intraday": {
-        "score": 47.3,
-        "volume_skew": -0.088,
-        "momentum": 36.7,
-        "vwap_score": 48.4,
-        "ad_signal": "bullish",
-        "ad_score": 0.4
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Trail Stop)",
@@ -2603,7 +2603,7 @@
     },
     {
       "ticker": "EFIH",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 49.38,
@@ -2744,7 +2744,7 @@
     },
     {
       "ticker": "ETEL",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 48.39,
@@ -2885,7 +2885,7 @@
     },
     {
       "ticker": "RACC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 42.59,
@@ -3026,7 +3026,7 @@
     },
     {
       "ticker": "MFPC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 45.93,
@@ -3167,10 +3167,10 @@
     },
     {
       "ticker": "EFID",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Buy",
-      "recommendation_basis": "Strong technical base (score=62.1, golden+diamond cross, ADX=31, MACD bullish) — ML=Buy, ChartScan abstain [EGX30 Neutral]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 62.14,
+      "recommendation_basis": "Strong technical base (score=61.4, golden+diamond cross, ADX=31, MACD bullish) — ML=Buy, ChartScan abstain [EGX30 Neutral]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
+      "score": 61.39,
       "score_breakdown": {
         "trend": 22.52,
         "macd": 5.14,
@@ -3180,7 +3180,7 @@
         "support": 0.0,
         "vwap": 4.8,
         "volume_profile": 5.4,
-        "intraday": 8.25
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 21.0,
@@ -3266,12 +3266,12 @@
         "high_price": 23.346
       },
       "intraday": {
-        "score": 55.0,
-        "volume_skew": -0.03,
-        "momentum": 17.5,
-        "vwap_score": 66.9,
-        "ad_signal": "neutral",
-        "ad_score": -0.2
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "3-12 days (Trail Stop)",
@@ -3293,7 +3293,7 @@
     },
     {
       "ticker": "JUFO",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 28.4,
@@ -3424,7 +3424,7 @@
     },
     {
       "ticker": "EGAL",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 27.4,
@@ -3570,10 +3570,10 @@
     },
     {
       "ticker": "SWDY",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
-      "recommendation_basis": "Score 51.6 < tradeable floor 60 — Buy shown as Watch",
-      "score": 51.59,
+      "recommendation_basis": "Score 50.5 < tradeable floor 60 — Buy shown as Watch",
+      "score": 50.51,
       "score_breakdown": {
         "trend": 22.81,
         "macd": 0.0,
@@ -3583,7 +3583,7 @@
         "support": 0.0,
         "vwap": 1.6,
         "volume_profile": 5.4,
-        "intraday": 8.58
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 116.0,
@@ -3673,13 +3673,13 @@
         "entry_price": 116.0,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 110.432,
+        "stop_loss": 111.36,
         "tp1": 117.16,
         "tp2": 118.32,
         "tp3": 122.96,
-        "tp1_rr": 0.21,
-        "tp2_rr": 0.42,
-        "tp3_rr": 1.25
+        "tp1_rr": 0.25,
+        "tp2_rr": 0.5,
+        "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
@@ -3689,12 +3689,12 @@
         "high_price": 118.37
       },
       "intraday": {
-        "score": 57.2,
-        "volume_skew": 0.955,
-        "momentum": 50.0,
-        "vwap_score": 33.6,
-        "ad_signal": "bearish",
-        "ad_score": -0.4
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Time Exit)",
@@ -3716,7 +3716,7 @@
     },
     {
       "ticker": "AMOC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 27.18,
@@ -3862,7 +3862,7 @@
     },
     {
       "ticker": "EGAS",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 34.58,
@@ -4003,10 +4003,10 @@
     },
     {
       "ticker": "ZEOT",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
-      "recommendation_basis": "Score 59.5 < tradeable floor 60 — Buy shown as Watch",
-      "score": 59.54,
+      "recommendation_basis": "Score 58.8 < tradeable floor 60 — Buy shown as Watch",
+      "score": 58.79,
       "score_breakdown": {
         "trend": 24.88,
         "macd": 5.61,
@@ -4016,7 +4016,7 @@
         "support": 0.0,
         "vwap": 6.4,
         "volume_profile": 5.4,
-        "intraday": 8.25
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 12.88,
@@ -4106,13 +4106,13 @@
         "entry_price": 12.88,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 11.861,
+        "stop_loss": 12.031,
         "tp1": 13.009,
         "tp2": 13.138,
         "tp3": 13.653,
-        "tp1_rr": 0.13,
-        "tp2_rr": 0.25,
-        "tp3_rr": 0.76
+        "tp1_rr": 0.15,
+        "tp2_rr": 0.3,
+        "tp3_rr": 0.91
       },
       "ml": {
         "signal": "Buy",
@@ -4122,12 +4122,12 @@
         "high_price": 13.976
       },
       "intraday": {
-        "score": 55.0,
-        "volume_skew": -0.11,
-        "momentum": 35.8,
-        "vwap_score": 16.0,
-        "ad_signal": "neutral",
-        "ad_score": -0.2
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Trail Stop)",
@@ -4149,7 +4149,7 @@
     },
     {
       "ticker": "AXPH",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 37.93,
@@ -4295,7 +4295,7 @@
     },
     {
       "ticker": "CPCI",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 33.62,
@@ -4441,7 +4441,7 @@
     },
     {
       "ticker": "ISPH",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 31.49,
@@ -4577,7 +4577,7 @@
     },
     {
       "ticker": "MCRO",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 26.5,
@@ -4713,7 +4713,7 @@
     },
     {
       "ticker": "RMDA",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 28.58,
@@ -4854,7 +4854,7 @@
     },
     {
       "ticker": "POUL",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 19.1,
@@ -4970,7 +4970,7 @@
     },
     {
       "ticker": "ORWE",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 32.62,
@@ -5111,7 +5111,7 @@
     },
     {
       "ticker": "AMIA",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 37.96,
@@ -5257,7 +5257,7 @@
     },
     {
       "ticker": "ETRS",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 49.81,
@@ -5388,7 +5388,7 @@
     },
     {
       "ticker": "MTIE",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 28.17,
@@ -5529,10 +5529,10 @@
     },
     {
       "ticker": "TALM",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
-      "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 48.03,
+      "recommendation_basis": "Score 51.2 < tradeable floor 60 — Buy shown as Watch",
+      "score": 51.25,
       "score_breakdown": {
         "trend": 22.65,
         "macd": 0.0,
@@ -5542,7 +5542,7 @@
         "support": 0.0,
         "vwap": 3.2,
         "volume_profile": 5.4,
-        "intraday": 4.27
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 20.02,
@@ -5643,12 +5643,12 @@
         "high_price": 21.627
       },
       "intraday": {
-        "score": 28.5,
-        "volume_skew": -0.608,
-        "momentum": 12.3,
-        "vwap_score": 39.9,
-        "ad_signal": "neutral",
-        "ad_score": 0.2
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-5 days (Time Exit)",
@@ -5670,7 +5670,7 @@
     },
     {
       "ticker": "OLFI",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 27.76,
@@ -5816,7 +5816,7 @@
     },
     {
       "ticker": "SIPC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 36.24,
@@ -5962,7 +5962,7 @@
     },
     {
       "ticker": "MBSC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
       "score": 41.05,
@@ -6108,7 +6108,7 @@
     },
     {
       "ticker": "ATQA",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 44.3,
@@ -6254,7 +6254,7 @@
     },
     {
       "ticker": "ISMQ",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
       "score": 28.1,
@@ -6390,7 +6390,7 @@
     },
     {
       "ticker": "ADCI",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 29.2,
@@ -6526,10 +6526,10 @@
     },
     {
       "ticker": "ICFC",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Strong Buy",
       "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX70 Bullish]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 68.11,
+      "score": 65.9,
       "score_breakdown": {
         "trend": 26.0,
         "macd": 0.0,
@@ -6539,7 +6539,7 @@
         "support": 0.0,
         "vwap": 6.4,
         "volume_profile": 7.2,
-        "intraday": 9.71
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 27.44,
@@ -6614,13 +6614,13 @@
         "entry_price": 27.44,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 25.04,
+        "stop_loss": 25.44,
         "tp1": 27.714,
         "tp2": 27.989,
         "tp3": 29.086,
-        "tp1_rr": 0.11,
-        "tp2_rr": 0.23,
-        "tp3_rr": 0.69
+        "tp1_rr": 0.14,
+        "tp2_rr": 0.27,
+        "tp3_rr": 0.82
       },
       "ml": {
         "signal": "Buy",
@@ -6630,12 +6630,12 @@
         "high_price": 32.412
       },
       "intraday": {
-        "score": 64.7,
-        "volume_skew": 0.463,
-        "momentum": 63.8,
-        "vwap_score": 76.5,
-        "ad_signal": "bearish",
-        "ad_score": -0.4
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-10 days (Trail Stop)",
@@ -6657,7 +6657,7 @@
     },
     {
       "ticker": "ORAS",
-      "run_date": "2026-12-03",
+      "run_date": "2026-12-04",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 33.52,
@@ -6751,10 +6751,10 @@
     },
     {
       "ticker": "MBEG",
-      "run_date": "2026-12-03",
-      "recommendation": "Watch",
-      "recommendation_basis": "Score 51.8 < tradeable floor 60 — Buy shown as Watch",
-      "score": 51.83,
+      "run_date": "2026-12-04",
+      "recommendation": "Avoid",
+      "recommendation_basis": "Base=Watch, ML=Avoid",
+      "score": 52.71,
       "score_breakdown": {
         "trend": 11.35,
         "macd": 5.18,
@@ -6764,7 +6764,7 @@
         "support": 0.0,
         "vwap": 3.2,
         "volume_profile": 7.2,
-        "intraday": 6.62
+        "intraday": 7.5
       },
       "price": {
         "current_egp": 5.35,
@@ -6854,28 +6854,28 @@
         "entry_price": 5.35,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 4.952,
+        "stop_loss": 5.018,
         "tp1": 5.403,
         "tp2": 5.457,
         "tp3": 5.671,
-        "tp1_rr": 0.13,
-        "tp2_rr": 0.27,
-        "tp3_rr": 0.81
+        "tp1_rr": 0.16,
+        "tp2_rr": 0.32,
+        "tp3_rr": 0.97
       },
       "ml": {
-        "signal": "Buy",
-        "confidence": 46.0,
-        "medium_price": 5.425,
-        "low_price": 4.835,
-        "high_price": 6.562
+        "signal": "Avoid",
+        "confidence": 7.0,
+        "medium_price": 5.359,
+        "low_price": 4.857,
+        "high_price": 5.929
       },
       "intraday": {
-        "score": 44.1,
-        "volume_skew": 0.16,
-        "momentum": 28.7,
-        "vwap_score": 54.2,
-        "ad_signal": "bearish",
-        "ad_score": -0.4
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
       },
       "holding": {
         "label": "2-7 days (Quick Exit)",
