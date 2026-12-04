@@ -40,10 +40,10 @@ def fetch_hourly(ticker: str, n_bars: int = 500, exchange: str = "EGX") -> Optio
         DataFrame with columns: open, high, low, close, volume
         Index is datetime (hourly timestamps)
     """
-    from tvDatafeed import Interval
     tv = _get_tv()
     if tv is None:
         return None
+    from tvDatafeed import Interval
 
     try:
         data = tv.get_hist(
@@ -66,10 +66,10 @@ def fetch_hourly(ticker: str, n_bars: int = 500, exchange: str = "EGX") -> Optio
 
 def fetch_30min(ticker: str, n_bars: int = 500, exchange: str = "EGX") -> Optional[pd.DataFrame]:
     """Fetch 30-minute OHLCV data for a ticker."""
-    from tvDatafeed import Interval
     tv = _get_tv()
     if tv is None:
         return None
+    from tvDatafeed import Interval
 
     try:
         data = tv.get_hist(
@@ -91,10 +91,10 @@ def fetch_30min(ticker: str, n_bars: int = 500, exchange: str = "EGX") -> Option
 
 def fetch_15min(ticker: str, n_bars: int = 500, exchange: str = "EGX") -> Optional[pd.DataFrame]:
     """Fetch 15-minute OHLCV data for a ticker."""
-    from tvDatafeed import Interval
     tv = _get_tv()
     if tv is None:
         return None
+    from tvDatafeed import Interval
 
     try:
         data = tv.get_hist(

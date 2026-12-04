@@ -46,10 +46,10 @@ def fetch_intraday_5min(ticker: str, n_bars: int = 400,
 
     Only fetches for Buy/Watch tickers to save API calls.
     """
-    from tvDatafeed import Interval
     tv = _get_tv()
     if tv is None:
         return None
+    from tvDatafeed import Interval
 
     # Try cache first
     if use_cache:
