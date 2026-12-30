@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-29",
+    "generated": "2026-12-30",
     "source": "EGX Signal Generator",
     "version": "v2.6",
     "description": "Structured signal data for AI agent consumption"
@@ -8,64 +8,65 @@
   "summary": {
     "total_stocks": 49,
     "recommendations": {
-      "Watch": 25,
-      "Avoid": 21,
-      "Strong Buy": 3
+      "Watch": 27,
+      "Avoid": 19,
+      "Buy": 1,
+      "Strong Buy": 2
     },
-    "avg_score": 36.8,
-    "min_score": 19.4,
-    "max_score": 61.1,
+    "avg_score": 39.4,
+    "min_score": 26.0,
+    "max_score": 68.3,
     "buy_tickers": [
-      "ETEL",
+      "ARAB",
       "EFID",
-      "ETRS"
+      "ICFC"
     ],
     "watch_tickers": [
       "ADIB",
       "SAUD",
       "SCEM",
-      "ARAB",
+      "AMER",
       "GGCC",
       "MASR",
       "ORHD",
       "PHDC",
       "LCSW",
-      "EFIH",
+      "ETEL",
       "RACC",
+      "MFPC",
       "EGAL",
       "SWDY",
       "EGAS",
       "ZEOT",
       "AXPH",
       "CPCI",
+      "ISPH",
+      "MCRO",
       "RMDA",
+      "ETRS",
       "TALM",
       "OLFI",
       "SIPC",
-      "MBSC",
       "ATQA",
-      "ISMQ",
-      "ICFC"
+      "ISMQ"
     ],
     "avoid_tickers": [
       "ARCC",
       "MCQE",
-      "AMER",
       "COPR",
       "ENGC",
       "OBRI",
       "OCDI",
       "RREI",
       "ZMID",
-      "MFPC",
+      "EFIH",
       "JUFO",
       "AMOC",
-      "ISPH",
-      "MCRO",
       "POUL",
       "ORWE",
       "AMIA",
       "MTIE",
+      "MBSC",
       "ADCI",
       "ORAS",
       "MBEG"
@@ -74,13 +75,13 @@
   "stocks": [
     {
       "ticker": "ADIB",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 38.73,
+      "score": 42.73,
       "score_breakdown": {
-        "trend": 9.43,
-        "macd": 0.0,
+        "trend": 9.5,
+        "macd": 3.93,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 4.2,
@@ -90,21 +91,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 45.56,
+        "current_egp": 45.7,
         "current_usd": 0.8491,
-        "fair_value_egp": 111.4091,
+        "fair_value_egp": 111.6988,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.89,
-        "adx": 20.46,
+        "rsi": 45.1,
+        "adx": 20.98,
         "mfi": 59.6,
-        "macd": -0.4679,
-        "macd_signal": -0.4648,
-        "macd_bullish": false,
-        "sma50": 46.867,
-        "sma200": 47.2101,
+        "macd": -0.4268,
+        "macd_signal": -0.4548,
+        "macd_bullish": true,
+        "sma50": 46.8468,
+        "sma200": 47.2852,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -112,13 +113,18 @@
       },
       "volume": {
         "avg_3m": 1293888.0,
-        "last_day": 604561.0,
-        "multiplier": 0.467
+        "last_day": 301231.0,
+        "multiplier": 0.233
       },
       "support_resistance": {
         "support": 44.5,
         "resistance": 46.88,
         "support_levels": [
+          {
+            "price": 45.584,
+            "strength": "Strong",
+            "touches": 11
+          },
           {
             "price": 44.587,
             "strength": "Strong",
@@ -137,11 +143,6 @@
             "touches": 13
           },
           {
-            "price": 45.584,
-            "strength": "Strong",
-            "touches": 11
-          },
-          {
             "price": 46.715,
             "strength": "Strong",
             "touches": 11
@@ -155,27 +156,32 @@
             "price": 52.1,
             "strength": "Strong",
             "touches": 9
+          },
+          {
+            "price": 53.667,
+            "strength": "Strong",
+            "touches": 5
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 45.56,
+        "entry_price": 45.7,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 43.738,
-        "tp1": 46.016,
-        "tp2": 46.471,
-        "tp3": 48.294,
+        "stop_loss": 43.872,
+        "tp1": 46.157,
+        "tp2": 46.614,
+        "tp3": 48.442,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 54.0,
-        "medium_price": 46.958,
-        "low_price": 39.939,
-        "high_price": 49.274
+        "confidence": 57.0,
+        "medium_price": 47.163,
+        "low_price": 40.471,
+        "high_price": 49.38
       },
       "intraday": {
         "score": null,
@@ -205,37 +211,37 @@
     },
     {
       "ticker": "SAUD",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
-      "recommendation_basis": "Score 55.5 < tradeable floor 60 — Buy shown as Watch",
-      "score": 55.49,
+      "recommendation_basis": "Score 57.3 < tradeable floor 60 — Buy shown as Watch",
+      "score": 57.34,
       "score_breakdown": {
-        "trend": 21.65,
+        "trend": 21.37,
         "macd": 0.0,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 4.2,
-        "support": 4.53,
+        "support": 6.68,
         "vwap": 3.2,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 23.08,
+        "current_egp": 22.88,
         "current_usd": 0.4286,
         "fair_value_egp": 96.2191,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 53.44,
-        "adx": 16.44,
+        "rsi": 50.31,
+        "adx": 16.08,
         "mfi": 58.83,
-        "macd": 0.1934,
-        "macd_signal": 0.2462,
+        "macd": 0.1454,
+        "macd_signal": 0.214,
         "macd_bullish": false,
-        "sma50": 22.1804,
-        "sma200": 22.0526,
+        "sma50": 22.2508,
+        "sma200": 22.1003,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -243,8 +249,8 @@
       },
       "volume": {
         "avg_3m": 1382699.0,
-        "last_day": 367156.0,
-        "multiplier": 0.266
+        "last_day": 664857.0,
+        "multiplier": 0.481
       },
       "support_resistance": {
         "support": 22.85,
@@ -253,7 +259,7 @@
           {
             "price": 22.794,
             "strength": "Strong",
-            "touches": 17
+            "touches": 18
           },
           {
             "price": 21.498,
@@ -300,13 +306,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 23.08,
+        "entry_price": 22.88,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 22.157,
-        "tp1": 23.311,
-        "tp2": 23.542,
-        "tp3": 24.465,
+        "stop_loss": 21.965,
+        "tp1": 23.109,
+        "tp2": 23.338,
+        "tp3": 24.253,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -314,9 +320,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 39.0,
-        "medium_price": 22.837,
-        "low_price": 21.89,
-        "high_price": 24.291
+        "medium_price": 22.629,
+        "low_price": 21.687,
+        "high_price": 24.083
       },
       "intraday": {
         "score": null,
@@ -341,12 +347,12 @@
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ARCC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
       "score": 26.0,
@@ -362,21 +368,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 55.48,
+        "current_egp": 55.85,
         "current_usd": 1.0206,
         "fair_value_egp": 412.1938,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 28.22,
-        "adx": 32.45,
+        "rsi": 30.28,
+        "adx": 34.42,
         "mfi": 64.07,
-        "macd": -3.0818,
-        "macd_signal": -2.4995,
+        "macd": -2.9371,
+        "macd_signal": -2.6714,
         "macd_bullish": false,
-        "sma50": 64.3644,
-        "sma200": 61.1947,
+        "sma50": 63.921,
+        "sma200": 61.2503,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -384,13 +390,18 @@
       },
       "volume": {
         "avg_3m": 541546.0,
-        "last_day": 441877.0,
-        "multiplier": 0.816
+        "last_day": 435027.0,
+        "multiplier": 0.803
       },
       "support_resistance": {
         "support": 53.8879,
         "resistance": 56.0152,
         "support_levels": [
+          {
+            "price": 55.588,
+            "strength": "Strong",
+            "touches": 6
+          },
           {
             "price": 53.79,
             "strength": "Strong",
@@ -409,40 +420,40 @@
             "touches": 12
           },
           {
-            "price": 55.588,
-            "strength": "Strong",
-            "touches": 6
-          },
-          {
             "price": 59.787,
             "strength": "Strong",
             "touches": 6
           },
           {
-            "price": 68.672,
+            "price": 61.388,
             "strength": "Strong",
             "touches": 6
+          },
+          {
+            "price": 57.057,
+            "strength": "Strong",
+            "touches": 5
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 55.48,
+        "entry_price": 55.85,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 53.261,
-        "tp1": 56.035,
-        "tp2": 56.59,
-        "tp3": 58.809,
+        "stop_loss": 53.616,
+        "tp1": 56.409,
+        "tp2": 56.967,
+        "tp3": 59.201,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Watch",
-        "confidence": 21.0,
-        "medium_price": 54.945,
-        "low_price": 53.048,
-        "high_price": 57.487
+        "confidence": 24.0,
+        "medium_price": 55.306,
+        "low_price": 53.471,
+        "high_price": 58.367
       },
       "intraday": {
         "score": null,
@@ -461,24 +472,24 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "bullish",
+        "candle_signal": "neutral",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "MCQE",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 28.97,
+      "score": 30.12,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 3.87,
+        "macd": 5.02,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
@@ -488,21 +499,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 168.79,
+        "current_egp": 170.62,
         "current_usd": 3.0593,
         "fair_value_egp": 1642.8866,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 47.54,
-        "adx": 12.41,
+        "rsi": 50.56,
+        "adx": 11.81,
         "mfi": 64.31,
-        "macd": -2.9192,
-        "macd_signal": -3.0756,
+        "macd": -2.0425,
+        "macd_signal": -2.771,
         "macd_bullish": true,
-        "sma50": 171.475,
-        "sma200": 188.9126,
+        "sma50": 171.453,
+        "sma200": 188.7186,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -510,8 +521,8 @@
       },
       "volume": {
         "avg_3m": 241578.0,
-        "last_day": 65252.0,
-        "multiplier": 0.27
+        "last_day": 47009.0,
+        "multiplier": 0.195
       },
       "support_resistance": {
         "support": 160.03,
@@ -521,6 +532,11 @@
             "price": 164.496,
             "strength": "Strong",
             "touches": 10
+          },
+          {
+            "price": 169.08,
+            "strength": "Strong",
+            "touches": 5
           },
           {
             "price": 144.5,
@@ -545,11 +561,6 @@
             "touches": 7
           },
           {
-            "price": 169.08,
-            "strength": "Strong",
-            "touches": 5
-          },
-          {
             "price": 184.15,
             "strength": "Strong",
             "touches": 5
@@ -563,27 +574,32 @@
             "price": 173.94,
             "strength": "Strong",
             "touches": 4
+          },
+          {
+            "price": 213.0,
+            "strength": "Strong",
+            "touches": 3
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 168.79,
+        "entry_price": 170.62,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 162.038,
-        "tp1": 170.478,
-        "tp2": 172.166,
-        "tp3": 178.917,
+        "stop_loss": 163.795,
+        "tp1": 172.326,
+        "tp2": 174.032,
+        "tp3": 180.857,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Avoid",
-        "confidence": 4.0,
-        "medium_price": 163.507,
-        "low_price": 158.906,
-        "high_price": 176.454
+        "confidence": 14.0,
+        "medium_price": 168.342,
+        "low_price": 160.953,
+        "high_price": 178.797
       },
       "intraday": {
         "score": null,
@@ -602,7 +618,7 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
@@ -613,37 +629,37 @@
     },
     {
       "ticker": "SCEM",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 19.4,
+      "score": 31.69,
       "score_breakdown": {
-        "trend": 3.9,
+        "trend": 9.19,
         "macd": 0.0,
         "rsi": 5.4,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 0.0,
+        "support": 7.0,
         "vwap": 0.8,
         "volume_profile": 1.8,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 79.91,
+        "current_egp": 80.5,
         "current_usd": 1.5141,
         "fair_value_egp": 609.6122,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 27.35,
-        "adx": 25.47,
+        "rsi": 31.03,
+        "adx": 26.45,
         "mfi": 60.94,
-        "macd": -3.7169,
-        "macd_signal": -2.8166,
+        "macd": -3.7694,
+        "macd_signal": -3.1677,
         "macd_bullish": false,
-        "sma50": 90.988,
-        "sma200": 77.7161,
+        "sma50": 90.709,
+        "sma200": 77.9516,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -651,8 +667,8 @@
       },
       "volume": {
         "avg_3m": 539566.0,
-        "last_day": 263177.0,
-        "multiplier": 0.488
+        "last_day": 392678.0,
+        "multiplier": 0.728
       },
       "support_resistance": {
         "support": 80.5,
@@ -698,23 +714,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 74.596,
+        "entry_price": 74.7,
         "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
         "entry_source": "BB Lower Band",
-        "stop_loss": 71.36,
-        "tp1": 75.342,
-        "tp2": 76.088,
-        "tp3": 79.072,
-        "tp1_rr": 0.23,
-        "tp2_rr": 0.46,
-        "tp3_rr": 1.38
+        "stop_loss": 71.53,
+        "tp1": 75.447,
+        "tp2": 76.194,
+        "tp3": 79.182,
+        "tp1_rr": 0.24,
+        "tp2_rr": 0.47,
+        "tp3_rr": 1.41
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 79.0,
-        "medium_price": 82.133,
-        "low_price": 77.042,
-        "high_price": 83.008
+        "confidence": 90.0,
+        "medium_price": 83.338,
+        "low_price": 77.715,
+        "high_price": 84.206
       },
       "intraday": {
         "score": null,
@@ -739,42 +755,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "AMER",
-      "run_date": "2026-12-29",
-      "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 39.99,
+      "run_date": "2026-12-30",
+      "recommendation": "Watch",
+      "recommendation_basis": "No Buy votes, no Avoid — Watch",
+      "score": 51.83,
       "score_breakdown": {
-        "trend": 9.57,
-        "macd": 5.31,
+        "trend": 10.32,
+        "macd": 6.64,
         "rsi": 9.0,
-        "volume": 0.0,
+        "volume": 4.78,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 3.2,
-        "volume_profile": 5.4,
+        "vwap": 6.4,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 3.79,
+        "current_egp": 3.9,
         "current_usd": 0.07,
         "fair_value_egp": null,
         "fair_value_method": "N/A",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 50.47,
-        "adx": 20.89,
+        "rsi": 53.88,
+        "adx": 19.18,
         "mfi": 65.73,
-        "macd": -0.0911,
-        "macd_signal": -0.1335,
+        "macd": -0.0459,
+        "macd_signal": -0.1052,
         "macd_bullish": true,
-        "sma50": 3.9522,
-        "sma200": 3.6797,
+        "sma50": 3.9374,
+        "sma200": 3.7007,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -782,8 +798,8 @@
       },
       "volume": {
         "avg_3m": 17821055.0,
-        "last_day": 14722094.0,
-        "multiplier": 0.826
+        "last_day": 32007016.0,
+        "multiplier": 1.796
       },
       "support_resistance": {
         "support": 3.38,
@@ -795,6 +811,16 @@
             "touches": 4
           },
           {
+            "price": 3.8,
+            "strength": "Strong",
+            "touches": 3
+          },
+          {
+            "price": 3.89,
+            "strength": "Strong",
+            "touches": 2
+          },
+          {
             "price": 3.706,
             "strength": "Medium",
             "touches": 2
@@ -803,14 +829,14 @@
             "price": 3.375,
             "strength": "Medium",
             "touches": 2
-          },
-          {
-            "price": 3.21,
-            "strength": "Weak",
-            "touches": 1
           }
         ],
         "resistance_levels": [
+          {
+            "price": 4.036,
+            "strength": "Strong",
+            "touches": 5
+          },
           {
             "price": 4.38,
             "strength": "Strong",
@@ -822,40 +848,35 @@
             "touches": 5
           },
           {
-            "price": 4.036,
-            "strength": "Strong",
-            "touches": 4
-          },
-          {
-            "price": 3.8,
-            "strength": "Strong",
-            "touches": 3
-          },
-          {
             "price": 4.563,
             "strength": "Strong",
             "touches": 3
+          },
+          {
+            "price": 4.77,
+            "strength": "Medium",
+            "touches": 2
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 3.79,
+        "entry_price": 3.9,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 3.587,
-        "tp1": 3.828,
-        "tp2": 3.866,
-        "tp3": 4.017,
-        "tp1_rr": 0.19,
-        "tp2_rr": 0.37,
-        "tp3_rr": 1.12
+        "stop_loss": 3.678,
+        "tp1": 3.939,
+        "tp2": 3.978,
+        "tp3": 4.134,
+        "tp1_rr": 0.18,
+        "tp2_rr": 0.35,
+        "tp3_rr": 1.05
       },
       "ml": {
-        "signal": "Avoid",
-        "confidence": 15.0,
-        "medium_price": 3.7,
-        "low_price": 3.534,
-        "high_price": 4.045
+        "signal": "Watch",
+        "confidence": 25.0,
+        "medium_price": 3.857,
+        "low_price": 3.637,
+        "high_price": 4.158
       },
       "intraday": {
         "score": null,
@@ -880,42 +901,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ARAB",
-      "run_date": "2026-12-29",
-      "recommendation": "Watch",
-      "recommendation_basis": "Score 58.7 < tradeable floor 60 — Buy shown as Watch",
-      "score": 58.68,
+      "run_date": "2026-12-30",
+      "recommendation": "Buy",
+      "recommendation_basis": "Strong technical base (score=68.3, golden+diamond cross, ADX=31, MACD bullish) — ML=Buy, ChartScan abstain [EGX70 Bullish]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
+      "score": 68.35,
       "score_breakdown": {
-        "trend": 25.02,
-        "macd": 4.9,
+        "trend": 25.42,
+        "macd": 4.73,
         "rsi": 9.0,
-        "volume": 0.45,
+        "volume": 8.1,
         "adi": 0.0,
         "support": 0.0,
         "vwap": 6.4,
-        "volume_profile": 5.4,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 0.284,
+        "current_egp": 0.289,
         "current_usd": 0.0054,
         "fair_value_egp": 0.1312,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 56.36,
-        "adx": 28.61,
+        "rsi": 58.16,
+        "adx": 30.59,
         "mfi": 58.63,
         "macd": 0.0081,
-        "macd_signal": 0.0075,
+        "macd_signal": 0.0077,
         "macd_bullish": true,
-        "sma50": 0.2596,
-        "sma200": 0.2307,
+        "sma50": 0.2608,
+        "sma200": 0.232,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -923,8 +944,8 @@
       },
       "volume": {
         "avg_3m": 361751243.0,
-        "last_day": 443830350.0,
-        "multiplier": 1.227
+        "last_day": 913591360.0,
+        "multiplier": 2.525
       },
       "support_resistance": {
         "support": 0.256,
@@ -958,11 +979,6 @@
         ],
         "resistance_levels": [
           {
-            "price": 0.287,
-            "strength": "Strong",
-            "touches": 4
-          },
-          {
             "price": 0.318,
             "strength": "Medium",
             "touches": 1
@@ -975,23 +991,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 0.284,
+        "entry_price": 0.289,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 0.269,
-        "tp1": 0.287,
-        "tp2": 0.29,
-        "tp3": 0.301,
+        "stop_loss": 0.274,
+        "tp1": 0.292,
+        "tp2": 0.295,
+        "tp3": 0.306,
         "tp1_rr": 0.19,
-        "tp2_rr": 0.38,
-        "tp3_rr": 1.14
+        "tp2_rr": 0.39,
+        "tp3_rr": 1.16
       },
       "ml": {
         "signal": "Buy",
         "confidence": 56.0,
-        "medium_price": 0.297,
-        "low_price": 0.247,
-        "high_price": 0.325
+        "medium_price": 0.303,
+        "low_price": 0.255,
+        "high_price": 0.329
       },
       "intraday": {
         "score": null,
@@ -1010,71 +1026,76 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "bullish",
+        "candle_signal": "neutral",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "COPR",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 45.16,
+      "recommendation_basis": "Base=Watch, ML=Avoid",
+      "score": 55.25,
       "score_breakdown": {
-        "trend": 21.66,
-        "macd": 0.0,
+        "trend": 22.48,
+        "macd": 5.16,
         "rsi": 9.0,
-        "volume": 0.0,
+        "volume": 0.71,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 1.6,
-        "volume_profile": 5.4,
+        "vwap": 3.2,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 0.444,
+        "current_egp": 0.458,
         "current_usd": 0.0082,
         "fair_value_egp": 0.4699,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 51.05,
-        "adx": 19.28,
+        "rsi": 54.41,
+        "adx": 19.88,
         "mfi": 60.82,
-        "macd": 0.0025,
-        "macd_signal": 0.004,
-        "macd_bullish": false,
-        "sma50": 0.4253,
-        "sma200": 0.3963,
+        "macd": 0.0046,
+        "macd_signal": 0.0041,
+        "macd_bullish": true,
+        "sma50": 0.4264,
+        "sma200": 0.3979,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
-        "regime": "ranging"
+        "regime": "transitioning"
       },
       "volume": {
         "avg_3m": 62219745.0,
-        "last_day": 26565548.0,
-        "multiplier": 0.427
+        "last_day": 84422126.0,
+        "multiplier": 1.357
       },
       "support_resistance": {
         "support": 0.435,
         "resistance": 0.449,
         "support_levels": [
           {
-            "price": 0.434,
+            "price": 0.445,
             "strength": "Strong",
-            "touches": 6
+            "touches": 7
           },
           {
             "price": 0.405,
             "strength": "Strong",
             "touches": 6
+          },
+          {
+            "price": 0.434,
+            "strength": "Strong",
+            "touches": 5
           },
           {
             "price": 0.421,
@@ -1085,23 +1106,13 @@
             "price": 0.374,
             "strength": "Strong",
             "touches": 3
-          },
-          {
-            "price": 0.363,
-            "strength": "Weak",
-            "touches": 1
           }
         ],
         "resistance_levels": [
           {
-            "price": 0.445,
-            "strength": "Strong",
-            "touches": 8
-          },
-          {
             "price": 0.459,
             "strength": "Strong",
-            "touches": 8
+            "touches": 9
           },
           {
             "price": 0.471,
@@ -1117,27 +1128,32 @@
             "price": 0.485,
             "strength": "Strong",
             "touches": 4
+          },
+          {
+            "price": 0.528,
+            "strength": "Medium",
+            "touches": 2
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 0.444,
+        "entry_price": 0.458,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 0.421,
-        "tp1": 0.448,
-        "tp2": 0.453,
-        "tp3": 0.471,
-        "tp1_rr": 0.19,
-        "tp2_rr": 0.39,
-        "tp3_rr": 1.16
+        "stop_loss": 0.43,
+        "tp1": 0.463,
+        "tp2": 0.467,
+        "tp3": 0.485,
+        "tp1_rr": 0.16,
+        "tp2_rr": 0.33,
+        "tp3_rr": 0.98
       },
       "ml": {
         "signal": "Avoid",
-        "confidence": 2.0,
-        "medium_price": 0.431,
-        "low_price": 0.413,
-        "high_price": 0.478
+        "confidence": 6.0,
+        "medium_price": 0.44,
+        "low_price": 0.425,
+        "high_price": 0.493
       },
       "intraday": {
         "score": null,
@@ -1156,48 +1172,48 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bearish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ENGC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 29.27,
+      "recommendation_basis": "Base=Avoid, ML=Watch",
+      "score": 29.56,
       "score_breakdown": {
         "trend": 0.0,
         "macd": 0.0,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 6.57,
+        "support": 6.86,
         "vwap": 0.8,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 33.97,
+        "current_egp": 33.93,
         "current_usd": 0.6482,
         "fair_value_egp": 107.5469,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 41.7,
-        "adx": 15.06,
+        "rsi": 41.56,
+        "adx": 15.3,
         "mfi": 66.38,
-        "macd": -0.7586,
-        "macd_signal": -0.7221,
+        "macd": -0.7533,
+        "macd_signal": -0.7346,
         "macd_bullish": false,
-        "sma50": 35.7932,
-        "sma200": 37.2399,
+        "sma50": 35.8466,
+        "sma200": 37.2619,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -1205,8 +1221,8 @@
       },
       "volume": {
         "avg_3m": 327059.0,
-        "last_day": 90233.0,
-        "multiplier": 0.276
+        "last_day": 92201.0,
+        "multiplier": 0.282
       },
       "support_resistance": {
         "support": 33.91,
@@ -1250,9 +1266,9 @@
             "touches": 9
           },
           {
-            "price": 34.519,
+            "price": 34.028,
             "strength": "Strong",
-            "touches": 8
+            "touches": 7
           },
           {
             "price": 35.74,
@@ -1267,23 +1283,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 33.97,
+        "entry_price": 33.93,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 32.465,
-        "tp1": 34.31,
-        "tp2": 34.649,
-        "tp3": 36.008,
-        "tp1_rr": 0.23,
-        "tp2_rr": 0.45,
-        "tp3_rr": 1.35
+        "stop_loss": 32.487,
+        "tp1": 34.269,
+        "tp2": 34.609,
+        "tp3": 35.966,
+        "tp1_rr": 0.24,
+        "tp2_rr": 0.47,
+        "tp3_rr": 1.41
       },
       "ml": {
-        "signal": "Avoid",
-        "confidence": 11.0,
-        "medium_price": 33.197,
-        "low_price": 31.918,
-        "high_price": 35.98
+        "signal": "Watch",
+        "confidence": 24.0,
+        "medium_price": 33.494,
+        "low_price": 32.013,
+        "high_price": 36.094
       },
       "intraday": {
         "score": null,
@@ -1308,42 +1324,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "GGCC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 27.75,
+      "score": 31.51,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.25,
+        "macd": 4.61,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 1.6,
-        "volume_profile": 5.4,
+        "vwap": 3.2,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 0.483,
+        "current_egp": 0.497,
         "current_usd": 0.009,
         "fair_value_egp": 0.8467,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 38.32,
-        "adx": 26.66,
+        "rsi": 45.31,
+        "adx": 26.39,
         "mfi": 63.41,
-        "macd": -0.0167,
-        "macd_signal": -0.019,
+        "macd": -0.0143,
+        "macd_signal": -0.0176,
         "macd_bullish": true,
-        "sma50": 0.53,
-        "sma200": 0.5875,
+        "sma50": 0.5244,
+        "sma200": 0.5891,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -1351,8 +1367,8 @@
       },
       "volume": {
         "avg_3m": 25140127.0,
-        "last_day": 11216947.0,
-        "multiplier": 0.446
+        "last_day": 14883715.0,
+        "multiplier": 0.592
       },
       "support_resistance": {
         "support": 0.461,
@@ -1365,8 +1381,8 @@
           },
           {
             "price": 0.48,
-            "strength": "Strong",
-            "touches": 2
+            "strength": "Medium",
+            "touches": 1
           },
           {
             "price": 0.461,
@@ -1383,7 +1399,7 @@
           {
             "price": 0.498,
             "strength": "Strong",
-            "touches": 5
+            "touches": 6
           },
           {
             "price": 0.519,
@@ -1396,30 +1412,30 @@
             "touches": 5
           },
           {
-            "price": 0.543,
-            "strength": "Medium",
-            "touches": 2
+            "price": 0.614,
+            "strength": "Strong",
+            "touches": 3
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 0.483,
+        "entry_price": 0.497,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 0.463,
-        "tp1": 0.488,
-        "tp2": 0.493,
-        "tp3": 0.512,
-        "tp1_rr": 0.24,
-        "tp2_rr": 0.48,
-        "tp3_rr": 1.45
+        "stop_loss": 0.477,
+        "tp1": 0.502,
+        "tp2": 0.507,
+        "tp3": 0.527,
+        "tp1_rr": 0.25,
+        "tp2_rr": 0.5,
+        "tp3_rr": 1.49
       },
       "ml": {
         "signal": "Buy",
         "confidence": 52.0,
-        "medium_price": 0.486,
-        "low_price": 0.464,
-        "high_price": 0.521
+        "medium_price": 0.5,
+        "low_price": 0.481,
+        "high_price": 0.539
       },
       "intraday": {
         "score": null,
@@ -1438,24 +1454,24 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "bearish",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "MASR",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 31.18,
+      "score": 31.58,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.28,
+        "macd": 4.68,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
@@ -1465,21 +1481,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 6.12,
+        "current_egp": 6.18,
         "current_usd": 0.1134,
         "fair_value_egp": 18.6941,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 44.23,
-        "adx": 21.97,
+        "rsi": 47.48,
+        "adx": 20.36,
         "mfi": 60.64,
-        "macd": -0.1431,
-        "macd_signal": -0.1638,
+        "macd": -0.1207,
+        "macd_signal": -0.1509,
         "macd_bullish": true,
-        "sma50": 6.4598,
-        "sma200": 6.9213,
+        "sma50": 6.421,
+        "sma200": 6.9306,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -1487,13 +1503,18 @@
       },
       "volume": {
         "avg_3m": 4912912.0,
-        "last_day": 2878939.0,
-        "multiplier": 0.586
+        "last_day": 4051792.0,
+        "multiplier": 0.825
       },
       "support_resistance": {
         "support": 6.0,
         "resistance": 6.8,
         "support_levels": [
+          {
+            "price": 6.17,
+            "strength": "Strong",
+            "touches": 11
+          },
           {
             "price": 6.0,
             "strength": "Strong",
@@ -1511,11 +1532,6 @@
           }
         ],
         "resistance_levels": [
-          {
-            "price": 6.17,
-            "strength": "Strong",
-            "touches": 11
-          },
           {
             "price": 6.329,
             "strength": "Strong",
@@ -1535,17 +1551,22 @@
             "price": 7.647,
             "strength": "Strong",
             "touches": 6
+          },
+          {
+            "price": 6.635,
+            "strength": "Strong",
+            "touches": 5
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 6.12,
+        "entry_price": 6.18,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 5.875,
-        "tp1": 6.181,
-        "tp2": 6.242,
-        "tp3": 6.487,
+        "stop_loss": 5.933,
+        "tp1": 6.242,
+        "tp2": 6.304,
+        "tp3": 6.551,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -1553,9 +1574,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 47.0,
-        "medium_price": 6.164,
-        "low_price": 5.756,
-        "high_price": 6.537
+        "medium_price": 6.245,
+        "low_price": 5.845,
+        "high_price": 6.596
       },
       "intraday": {
         "score": null,
@@ -1574,24 +1595,24 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "OBRI",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 30.55,
+      "score": 30.85,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 5.45,
+        "macd": 5.75,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
@@ -1601,21 +1622,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 22.16,
+        "current_egp": 22.2,
         "current_usd": 0.4168,
         "fair_value_egp": 22.5362,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 48.69,
-        "adx": 12.7,
+        "rsi": 49.02,
+        "adx": 11.06,
         "mfi": 62.93,
-        "macd": -0.3252,
-        "macd_signal": -0.4952,
+        "macd": -0.2483,
+        "macd_signal": -0.4122,
         "macd_bullish": true,
-        "sma50": 22.7472,
-        "sma200": 31.2562,
+        "sma50": 22.6102,
+        "sma200": 31.1622,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -1623,8 +1644,8 @@
       },
       "volume": {
         "avg_3m": 387159.0,
-        "last_day": 117400.0,
-        "multiplier": 0.303
+        "last_day": 155856.0,
+        "multiplier": 0.403
       },
       "support_resistance": {
         "support": 20.25,
@@ -1634,11 +1655,6 @@
             "price": 21.09,
             "strength": "Strong",
             "touches": 5
-          },
-          {
-            "price": 21.665,
-            "strength": "Strong",
-            "touches": 4
           },
           {
             "price": 20.16,
@@ -1653,14 +1669,14 @@
         ],
         "resistance_levels": [
           {
+            "price": 22.603,
+            "strength": "Strong",
+            "touches": 10
+          },
+          {
             "price": 25.782,
             "strength": "Strong",
             "touches": 8
-          },
-          {
-            "price": 22.678,
-            "strength": "Strong",
-            "touches": 6
           },
           {
             "price": 23.518,
@@ -1680,23 +1696,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 22.16,
+        "entry_price": 22.2,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 21.1,
-        "tp1": 22.382,
-        "tp2": 22.603,
-        "tp3": 23.49,
-        "tp1_rr": 0.21,
-        "tp2_rr": 0.42,
-        "tp3_rr": 1.25
+        "stop_loss": 21.18,
+        "tp1": 22.422,
+        "tp2": 22.644,
+        "tp3": 23.532,
+        "tp1_rr": 0.22,
+        "tp2_rr": 0.44,
+        "tp3_rr": 1.31
       },
       "ml": {
         "signal": "Avoid",
         "confidence": 2.0,
-        "medium_price": 21.631,
-        "low_price": 20.138,
-        "high_price": 23.713
+        "medium_price": 21.528,
+        "low_price": 20.066,
+        "high_price": 23.436
       },
       "intraday": {
         "score": null,
@@ -1721,51 +1737,51 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "OCDI",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 28.4,
+      "score": 32.88,
       "score_breakdown": {
         "trend": 3.9,
-        "macd": 0.0,
+        "macd": 3.68,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 0.8,
+        "vwap": 1.6,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 23.12,
+        "current_egp": 23.19,
         "current_usd": 0.4307,
         "fair_value_egp": 22.1285,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 41.27,
-        "adx": 23.27,
+        "rsi": 42.21,
+        "adx": 21.95,
         "mfi": 61.39,
-        "macd": -0.4998,
-        "macd_signal": -0.4611,
-        "macd_bullish": false,
-        "sma50": 24.3062,
-        "sma200": 24.928,
+        "macd": -0.4564,
+        "macd_signal": -0.4632,
+        "macd_bullish": true,
+        "sma50": 24.1806,
+        "sma200": 24.9812,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
-        "regime": "transitioning"
+        "regime": "ranging"
       },
       "volume": {
         "avg_3m": 1154697.0,
-        "last_day": 951239.0,
-        "multiplier": 0.824
+        "last_day": 865883.0,
+        "multiplier": 0.75
       },
       "support_resistance": {
         "support": 22.2,
@@ -1806,7 +1822,7 @@
           {
             "price": 23.25,
             "strength": "Strong",
-            "touches": 8
+            "touches": 7
           },
           {
             "price": 24.403,
@@ -1821,23 +1837,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 23.12,
+        "entry_price": 23.19,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 22.195,
-        "tp1": 23.351,
-        "tp2": 23.582,
-        "tp3": 24.507,
+        "stop_loss": 22.262,
+        "tp1": 23.422,
+        "tp2": 23.654,
+        "tp3": 24.581,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Watch",
-        "confidence": 21.0,
-        "medium_price": 23.201,
-        "low_price": 21.704,
-        "high_price": 24.682
+        "confidence": 28.0,
+        "medium_price": 23.351,
+        "low_price": 21.785,
+        "high_price": 24.722
       },
       "intraday": {
         "score": null,
@@ -1856,24 +1872,24 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ORHD",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 27.4,
+      "score": 31.34,
       "score_breakdown": {
         "trend": 3.9,
-        "macd": 0.0,
+        "macd": 3.94,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
@@ -1883,21 +1899,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 10.15,
+        "current_egp": 10.32,
         "current_usd": 0.1898,
         "fair_value_egp": 7.7454,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 44.82,
-        "adx": 17.21,
+        "rsi": 49.22,
+        "adx": 15.1,
         "mfi": 61.95,
-        "macd": -0.1268,
-        "macd_signal": -0.1046,
-        "macd_bullish": false,
-        "sma50": 10.278,
-        "sma200": 10.8821,
+        "macd": -0.0981,
+        "macd_signal": -0.1047,
+        "macd_bullish": true,
+        "sma50": 10.277,
+        "sma200": 10.9115,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -1905,17 +1921,22 @@
       },
       "volume": {
         "avg_3m": 9119374.0,
-        "last_day": 4012248.0,
-        "multiplier": 0.44
+        "last_day": 6213671.0,
+        "multiplier": 0.681
       },
       "support_resistance": {
         "support": 9.7,
         "resistance": 10.71,
         "support_levels": [
           {
+            "price": 10.25,
+            "strength": "Strong",
+            "touches": 15
+          },
+          {
             "price": 10.043,
             "strength": "Strong",
-            "touches": 13
+            "touches": 12
           },
           {
             "price": 9.51,
@@ -1931,19 +1952,9 @@
             "price": 9.7,
             "strength": "Medium",
             "touches": 1
-          },
-          {
-            "price": 8.5,
-            "strength": "Weak",
-            "touches": 1
           }
         ],
         "resistance_levels": [
-          {
-            "price": 10.25,
-            "strength": "Strong",
-            "touches": 15
-          },
           {
             "price": 10.472,
             "strength": "Strong",
@@ -1963,27 +1974,32 @@
             "price": 11.405,
             "strength": "Medium",
             "touches": 2
+          },
+          {
+            "price": 11.586,
+            "strength": "Medium",
+            "touches": 2
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 10.15,
+        "entry_price": 10.32,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 9.744,
-        "tp1": 10.252,
-        "tp2": 10.353,
-        "tp3": 10.759,
+        "stop_loss": 9.907,
+        "tp1": 10.423,
+        "tp2": 10.526,
+        "tp3": 10.939,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 61.0,
-        "medium_price": 10.437,
-        "low_price": 9.747,
-        "high_price": 11.113
+        "confidence": 73.0,
+        "medium_price": 10.67,
+        "low_price": 9.959,
+        "high_price": 11.244
       },
       "intraday": {
         "score": null,
@@ -2013,37 +2029,37 @@
     },
     {
       "ticker": "PHDC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 26.8,
+      "score": 29.8,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.66,
+        "macd": 4.7,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 2.24,
-        "vwap": 1.6,
-        "volume_profile": 1.8,
+        "support": 0.0,
+        "vwap": 3.2,
+        "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 11.02,
+        "current_egp": 11.05,
         "current_usd": 0.2075,
         "fair_value_egp": 31.7676,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.67,
-        "adx": 19.0,
+        "rsi": 44.72,
+        "adx": 18.43,
         "mfi": 61.29,
-        "macd": -0.139,
-        "macd_signal": -0.173,
+        "macd": -0.1245,
+        "macd_signal": -0.1564,
         "macd_bullish": true,
-        "sma50": 11.474,
-        "sma200": 12.6908,
+        "sma50": 11.3966,
+        "sma200": 12.7146,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -2051,8 +2067,8 @@
       },
       "volume": {
         "avg_3m": 8636963.0,
-        "last_day": 3266302.0,
-        "multiplier": 0.378
+        "last_day": 3244388.0,
+        "multiplier": 0.376
       },
       "support_resistance": {
         "support": 10.81,
@@ -2103,23 +2119,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 11.02,
+        "entry_price": 11.05,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 10.579,
-        "tp1": 11.13,
-        "tp2": 11.24,
-        "tp3": 11.681,
+        "stop_loss": 10.608,
+        "tp1": 11.161,
+        "tp2": 11.271,
+        "tp3": 11.713,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 71.0,
-        "medium_price": 11.308,
-        "low_price": 10.652,
-        "high_price": 11.842
+        "confidence": 82.0,
+        "medium_price": 11.42,
+        "low_price": 10.707,
+        "high_price": 12.003
       },
       "intraday": {
         "score": null,
@@ -2149,15 +2165,15 @@
     },
     {
       "ticker": "RREI",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 27.54,
+      "score": 27.97,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.04,
+        "macd": 4.32,
         "rsi": 9.0,
-        "volume": 0.0,
+        "volume": 0.15,
         "adi": 0.0,
         "support": 0.0,
         "vwap": 1.6,
@@ -2165,21 +2181,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 2.53,
+        "current_egp": 2.56,
         "current_usd": 0.0479,
         "fair_value_egp": 2.8145,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.14,
-        "adx": 21.47,
+        "rsi": 45.35,
+        "adx": 20.03,
         "mfi": 63.75,
-        "macd": -0.0691,
-        "macd_signal": -0.0752,
+        "macd": -0.0617,
+        "macd_signal": -0.0712,
         "macd_bullish": true,
-        "sma50": 2.6826,
-        "sma200": 3.4473,
+        "sma50": 2.6542,
+        "sma200": 3.4493,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -2187,8 +2203,8 @@
       },
       "volume": {
         "avg_3m": 3205295.0,
-        "last_day": 725915.0,
-        "multiplier": 0.226
+        "last_day": 3446458.0,
+        "multiplier": 1.075
       },
       "support_resistance": {
         "support": 2.41,
@@ -2197,7 +2213,7 @@
           {
             "price": 2.51,
             "strength": "Strong",
-            "touches": 5
+            "touches": 4
           },
           {
             "price": 2.41,
@@ -2217,17 +2233,17 @@
         ],
         "resistance_levels": [
           {
-            "price": 2.703,
-            "strength": "Strong",
-            "touches": 10
-          },
-          {
-            "price": 2.57,
+            "price": 2.71,
             "strength": "Strong",
             "touches": 7
           },
           {
-            "price": 2.625,
+            "price": 2.57,
+            "strength": "Strong",
+            "touches": 6
+          },
+          {
+            "price": 2.624,
             "strength": "Strong",
             "touches": 5
           },
@@ -2244,23 +2260,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 2.53,
+        "entry_price": 2.56,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 2.376,
-        "tp1": 2.555,
-        "tp2": 2.581,
-        "tp3": 2.682,
-        "tp1_rr": 0.16,
-        "tp2_rr": 0.33,
-        "tp3_rr": 0.99
+        "stop_loss": 2.394,
+        "tp1": 2.586,
+        "tp2": 2.611,
+        "tp3": 2.714,
+        "tp1_rr": 0.15,
+        "tp2_rr": 0.31,
+        "tp3_rr": 0.93
       },
       "ml": {
         "signal": "Avoid",
-        "confidence": 2.0,
-        "medium_price": 2.516,
-        "low_price": 2.265,
-        "high_price": 2.714
+        "confidence": 0.0,
+        "medium_price": 2.554,
+        "low_price": 2.303,
+        "high_price": 2.787
       },
       "intraday": {
         "score": null,
@@ -2279,48 +2295,48 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ZMID",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 33.84,
+      "score": 33.99,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.19,
+        "macd": 4.46,
         "rsi": 9.0,
-        "volume": 0.11,
+        "volume": 0.0,
         "adi": 0.0,
-        "support": 2.65,
-        "vwap": 3.2,
+        "support": 4.23,
+        "vwap": 1.6,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 6.3,
+        "current_egp": 6.26,
         "current_usd": 0.1169,
         "fair_value_egp": 5.3623,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 46.72,
-        "adx": 19.66,
+        "rsi": 45.82,
+        "adx": 17.85,
         "mfi": 63.96,
-        "macd": -0.1305,
-        "macd_signal": -0.1464,
+        "macd": -0.1147,
+        "macd_signal": -0.1365,
         "macd_bullish": true,
-        "sma50": 6.5434,
-        "sma200": 6.7569,
+        "sma50": 6.5142,
+        "sma200": 6.7664,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -2328,8 +2344,8 @@
       },
       "volume": {
         "avg_3m": 11581855.0,
-        "last_day": 12234986.0,
-        "multiplier": 1.056
+        "last_day": 4879695.0,
+        "multiplier": 0.421
       },
       "support_resistance": {
         "support": 6.19,
@@ -2380,13 +2396,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 6.3,
+        "entry_price": 6.26,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 6.048,
-        "tp1": 6.363,
-        "tp2": 6.426,
-        "tp3": 6.678,
+        "stop_loss": 6.01,
+        "tp1": 6.323,
+        "tp2": 6.385,
+        "tp3": 6.636,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -2394,9 +2410,9 @@
       "ml": {
         "signal": "Avoid",
         "confidence": 14.0,
-        "medium_price": 6.251,
-        "low_price": 5.703,
-        "high_price": 6.681
+        "medium_price": 6.239,
+        "low_price": 5.748,
+        "high_price": 6.594
       },
       "intraday": {
         "score": null,
@@ -2415,26 +2431,26 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "bullish",
+        "candle_signal": "neutral",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "LCSW",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 23.61,
+      "score": 29.74,
       "score_breakdown": {
         "trend": 3.9,
         "macd": 0.0,
         "rsi": 5.4,
-        "volume": 0.61,
+        "volume": 6.74,
         "adi": 0.0,
         "support": 0.0,
         "vwap": 0.8,
@@ -2442,21 +2458,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 30.15,
+        "current_egp": 28.97,
         "current_usd": 0.573,
         "fair_value_egp": 26.8625,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 31.83,
-        "adx": 32.88,
+        "rsi": 28.92,
+        "adx": 35.09,
         "mfi": 64.52,
-        "macd": -2.1792,
-        "macd_signal": -1.7497,
+        "macd": -2.3062,
+        "macd_signal": -1.9396,
         "macd_bullish": false,
-        "sma50": 36.6426,
-        "sma200": 31.4837,
+        "sma50": 36.4766,
+        "sma200": 31.5274,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -2464,25 +2480,20 @@
       },
       "volume": {
         "avg_3m": 652921.0,
-        "last_day": 850590.0,
-        "multiplier": 1.303
+        "last_day": 1426376.0,
+        "multiplier": 2.185
       },
       "support_resistance": {
         "support": 30.2,
         "resistance": 31.33,
         "support_levels": [
           {
-            "price": 29.92,
+            "price": 28.86,
             "strength": "Medium",
-            "touches": 1
+            "touches": 2
           },
           {
             "price": 28.0,
-            "strength": "Weak",
-            "touches": 1
-          },
-          {
-            "price": 28.86,
             "strength": "Weak",
             "touches": 1
           }
@@ -2499,14 +2510,14 @@
             "touches": 9
           },
           {
-            "price": 31.097,
+            "price": 34.734,
             "strength": "Strong",
             "touches": 8
           },
           {
-            "price": 34.734,
+            "price": 31.1,
             "strength": "Strong",
-            "touches": 8
+            "touches": 7
           },
           {
             "price": 35.6,
@@ -2516,23 +2527,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 30.15,
+        "entry_price": 28.97,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 28.412,
-        "tp1": 30.451,
-        "tp2": 30.753,
-        "tp3": 31.959,
-        "tp1_rr": 0.17,
-        "tp2_rr": 0.35,
-        "tp3_rr": 1.04
+        "stop_loss": 27.048,
+        "tp1": 29.26,
+        "tp2": 29.549,
+        "tp3": 30.708,
+        "tp1_rr": 0.15,
+        "tp2_rr": 0.3,
+        "tp3_rr": 0.9
       },
       "ml": {
         "signal": "Buy",
         "confidence": 40.0,
-        "medium_price": 30.453,
-        "low_price": 28.49,
-        "high_price": 32.181
+        "medium_price": 29.261,
+        "low_price": 27.375,
+        "high_price": 30.921
       },
       "intraday": {
         "score": null,
@@ -2557,42 +2568,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "EFIH",
-      "run_date": "2026-12-29",
-      "recommendation": "Watch",
-      "recommendation_basis": "1 Buy (Base), others disagree",
-      "score": 60.79,
+      "run_date": "2026-12-30",
+      "recommendation": "Avoid",
+      "recommendation_basis": "Base=Watch, ML=Avoid",
+      "score": 59.72,
       "score_breakdown": {
-        "trend": 22.59,
+        "trend": 22.72,
         "macd": 9.0,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 6.4,
+        "vwap": 5.2,
         "volume_profile": 6.3,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 24.94,
+        "current_egp": 25.11,
         "current_usd": 0.444,
         "fair_value_egp": 7.7486,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 59.47,
-        "adx": 14.57,
+        "rsi": 60.01,
+        "adx": 15.67,
         "mfi": 57.61,
-        "macd": 0.0857,
-        "macd_signal": -0.0128,
+        "macd": 0.1755,
+        "macd_signal": 0.0455,
         "macd_bullish": true,
-        "sma50": 23.8746,
-        "sma200": 22.4244,
+        "sma50": 23.9078,
+        "sma200": 22.4805,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -2600,8 +2611,8 @@
       },
       "volume": {
         "avg_3m": 2127891.0,
-        "last_day": 1392461.0,
-        "multiplier": 0.654
+        "last_day": 510164.0,
+        "multiplier": 0.24
       },
       "support_resistance": {
         "support": 23.6,
@@ -2618,27 +2629,22 @@
             "touches": 14
           },
           {
-            "price": 24.316,
+            "price": 25.07,
             "strength": "Strong",
             "touches": 9
+          },
+          {
+            "price": 24.316,
+            "strength": "Strong",
+            "touches": 8
           },
           {
             "price": 22.324,
             "strength": "Strong",
             "touches": 4
-          },
-          {
-            "price": 20.156,
-            "strength": "Strong",
-            "touches": 3
           }
         ],
         "resistance_levels": [
-          {
-            "price": 25.07,
-            "strength": "Strong",
-            "touches": 8
-          },
           {
             "price": 26.059,
             "strength": "Weak",
@@ -2647,23 +2653,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 24.94,
+        "entry_price": 25.11,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 23.942,
-        "tp1": 25.189,
-        "tp2": 25.439,
-        "tp3": 26.436,
+        "stop_loss": 24.106,
+        "tp1": 25.361,
+        "tp2": 25.612,
+        "tp3": 26.617,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Avoid",
-        "confidence": 15.0,
-        "medium_price": 23.726,
-        "low_price": 23.512,
-        "high_price": 25.744
+        "confidence": 10.0,
+        "medium_price": 23.926,
+        "low_price": 23.655,
+        "high_price": 25.793
       },
       "intraday": {
         "score": null,
@@ -2682,7 +2688,7 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
@@ -2693,37 +2699,37 @@
     },
     {
       "ticker": "ETEL",
-      "run_date": "2026-12-29",
-      "recommendation": "Strong Buy",
-      "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX30 Neutral]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 61.08,
+      "run_date": "2026-12-30",
+      "recommendation": "Watch",
+      "recommendation_basis": "Score 59.7 < tradeable floor 60 — Buy shown as Watch",
+      "score": 59.68,
       "score_breakdown": {
         "trend": 26.0,
-        "macd": 5.88,
+        "macd": 5.68,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 6.4,
+        "vwap": 5.2,
         "volume_profile": 6.3,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 143.51,
+        "current_egp": 147.99,
         "current_usd": 2.6878,
         "fair_value_egp": 570.2712,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 58.84,
-        "adx": 20.41,
+        "rsi": 65.63,
+        "adx": 21.53,
         "mfi": 56.45,
-        "macd": 2.7238,
-        "macd_signal": 2.1688,
+        "macd": 2.9252,
+        "macd_signal": 2.4012,
         "macd_bullish": true,
-        "sma50": 134.8316,
-        "sma200": 112.6881,
+        "sma50": 135.0128,
+        "sma200": 113.2751,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -2731,8 +2737,8 @@
       },
       "volume": {
         "avg_3m": 2382762.0,
-        "last_day": 615614.0,
-        "multiplier": 0.258
+        "last_day": 924262.0,
+        "multiplier": 0.388
       },
       "support_resistance": {
         "support": 129.03,
@@ -2742,6 +2748,11 @@
             "price": 139.85,
             "strength": "Strong",
             "touches": 11
+          },
+          {
+            "price": 142.483,
+            "strength": "Strong",
+            "touches": 9
           },
           {
             "price": 132.809,
@@ -2757,19 +2768,9 @@
             "price": 135.711,
             "strength": "Strong",
             "touches": 7
-          },
-          {
-            "price": 142.25,
-            "strength": "Strong",
-            "touches": 7
           }
         ],
         "resistance_levels": [
-          {
-            "price": 146.444,
-            "strength": "Strong",
-            "touches": 6
-          },
           {
             "price": 148.8,
             "strength": "Strong",
@@ -2783,23 +2784,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 143.51,
+        "entry_price": 147.99,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 137.77,
-        "tp1": 144.945,
-        "tp2": 146.38,
-        "tp3": 152.121,
+        "stop_loss": 142.07,
+        "tp1": 149.47,
+        "tp2": 150.95,
+        "tp3": 156.869,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 97.0,
-        "medium_price": 149.763,
-        "low_price": 142.73,
-        "high_price": 155.265
+        "confidence": 100.0,
+        "medium_price": 156.065,
+        "low_price": 146.834,
+        "high_price": 161.815
       },
       "intraday": {
         "score": null,
@@ -2818,7 +2819,7 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
@@ -2829,10 +2830,10 @@
     },
     {
       "ticker": "RACC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 35.7,
+      "score": 37.5,
       "score_breakdown": {
         "trend": 0.0,
         "macd": 9.0,
@@ -2841,25 +2842,25 @@
         "adi": 0.0,
         "support": 0.0,
         "vwap": 4.8,
-        "volume_profile": 5.4,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 8.22,
+        "current_egp": 8.23,
         "current_usd": 0.152,
         "fair_value_egp": 9.1785,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 55.74,
-        "adx": 31.2,
+        "rsi": 55.93,
+        "adx": 29.07,
         "mfi": 60.34,
-        "macd": 0.025,
-        "macd_signal": -0.0189,
+        "macd": 0.0446,
+        "macd_signal": 0.0027,
         "macd_bullish": true,
-        "sma50": 7.9184,
-        "sma200": 9.1642,
+        "sma50": 7.9078,
+        "sma200": 9.1611,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -2867,8 +2868,8 @@
       },
       "volume": {
         "avg_3m": 699259.0,
-        "last_day": 165127.0,
-        "multiplier": 0.236
+        "last_day": 112830.0,
+        "multiplier": 0.161
       },
       "support_resistance": {
         "support": 7.4,
@@ -2924,23 +2925,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 8.035,
+        "entry_price": 8.036,
         "entry_action": "WAIT FOR PULLBACK",
         "entry_source": "EMA 20",
-        "stop_loss": 7.714,
-        "tp1": 8.115,
-        "tp2": 8.196,
-        "tp3": 8.517,
+        "stop_loss": 7.715,
+        "tp1": 8.116,
+        "tp2": 8.197,
+        "tp3": 8.518,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 57.0,
-        "medium_price": 8.475,
-        "low_price": 7.708,
-        "high_price": 9.14
+        "confidence": 46.0,
+        "medium_price": 8.42,
+        "low_price": 7.698,
+        "high_price": 9.182
       },
       "intraday": {
         "score": null,
@@ -2965,42 +2966,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "MFPC",
-      "run_date": "2026-12-29",
-      "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 27.57,
+      "run_date": "2026-12-30",
+      "recommendation": "Watch",
+      "recommendation_basis": "1 Buy (ML), others disagree",
+      "score": 26.73,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.31,
+        "macd": 4.57,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 4.16,
+        "support": 3.05,
         "vwap": 0.8,
         "volume_profile": 1.8,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 35.78,
+        "current_egp": 35.94,
         "current_usd": 0.6734,
         "fair_value_egp": 47.1281,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 42.22,
-        "adx": 14.73,
+        "rsi": 43.47,
+        "adx": 14.81,
         "mfi": 61.77,
-        "macd": -0.9462,
-        "macd_signal": -1.0895,
+        "macd": -0.823,
+        "macd_signal": -1.0041,
         "macd_bullish": true,
-        "sma50": 39.0908,
-        "sma200": 41.3561,
+        "sma50": 38.6452,
+        "sma200": 41.3197,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -3008,8 +3009,8 @@
       },
       "volume": {
         "avg_3m": 2422598.0,
-        "last_day": 404955.0,
-        "multiplier": 0.167
+        "last_day": 629137.0,
+        "multiplier": 0.26
       },
       "support_resistance": {
         "support": 35.37,
@@ -3028,7 +3029,7 @@
             "touches": 8
           },
           {
-            "price": 36.085,
+            "price": 36.213,
             "strength": "Strong",
             "touches": 5
           },
@@ -3050,23 +3051,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 35.78,
+        "entry_price": 35.94,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 34.349,
-        "tp1": 36.138,
-        "tp2": 36.496,
-        "tp3": 37.927,
+        "stop_loss": 34.502,
+        "tp1": 36.299,
+        "tp2": 36.659,
+        "tp3": 38.096,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
-        "signal": "Watch",
-        "confidence": 30.0,
-        "medium_price": 35.54,
-        "low_price": 33.773,
-        "high_price": 37.521
+        "signal": "Buy",
+        "confidence": 43.0,
+        "medium_price": 36.116,
+        "low_price": 33.913,
+        "high_price": 37.773
       },
       "intraday": {
         "score": null,
@@ -3096,13 +3097,13 @@
     },
     {
       "ticker": "EFID",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Strong Buy",
-      "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX30 Neutral]; entry: WAIT — SIGNIFICANT DIP REQUIRED (VP VA Low) — chase/wait risk, direction kept",
-      "score": 61.08,
+      "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX30 Neutral]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
+      "score": 61.35,
       "score_breakdown": {
-        "trend": 24.25,
-        "macd": 5.33,
+        "trend": 24.27,
+        "macd": 5.58,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 3.5,
@@ -3112,21 +3113,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 22.75,
+        "current_egp": 22.85,
         "current_usd": 0.4108,
         "fair_value_egp": 12.4448,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 66.47,
-        "adx": 21.98,
+        "rsi": 66.1,
+        "adx": 25.5,
         "mfi": 62.92,
-        "macd": 0.4757,
-        "macd_signal": 0.4124,
+        "macd": 0.544,
+        "macd_signal": 0.4535,
         "macd_bullish": true,
-        "sma50": 20.2282,
-        "sma200": 19.498,
+        "sma50": 20.3866,
+        "sma200": 19.5418,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -3134,8 +3135,8 @@
       },
       "volume": {
         "avg_3m": 1859264.0,
-        "last_day": 987178.0,
-        "multiplier": 0.531
+        "last_day": 636766.0,
+        "multiplier": 0.342
       },
       "support_resistance": {
         "support": 20.77,
@@ -3170,23 +3171,23 @@
         "resistance_levels": []
       },
       "trade_plan": {
-        "entry_price": 20.987,
-        "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
-        "entry_source": "VP VA Low",
-        "stop_loss": 20.148,
-        "tp1": 21.197,
-        "tp2": 21.407,
-        "tp3": 22.246,
+        "entry_price": 22.85,
+        "entry_action": "CHASE — NO CLEAN PULLBACK",
+        "entry_source": "Fallback (no clean setup)",
+        "stop_loss": 21.936,
+        "tp1": 23.079,
+        "tp2": 23.307,
+        "tp3": 24.221,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 46.0,
-        "medium_price": 22.425,
-        "low_price": 22.219,
-        "high_price": 23.56
+        "confidence": 35.0,
+        "medium_price": 22.542,
+        "low_price": 22.295,
+        "high_price": 23.673
       },
       "intraday": {
         "score": null,
@@ -3216,37 +3217,37 @@
     },
     {
       "ticker": "JUFO",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 36.22,
+      "score": 40.51,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 3.98,
+        "macd": 4.83,
         "rsi": 9.0,
-        "volume": 8.74,
+        "volume": 8.98,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 1.6,
+        "vwap": 4.8,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 20.45,
+        "current_egp": 21.2,
         "current_usd": 0.375,
         "fair_value_egp": 20.1103,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 39.91,
-        "adx": 27.78,
+        "rsi": 49.68,
+        "adx": 24.72,
         "mfi": 58.13,
-        "macd": -0.6803,
-        "macd_signal": -0.7313,
+        "macd": -0.5175,
+        "macd_signal": -0.6696,
         "macd_bullish": true,
-        "sma50": 22.2946,
-        "sma200": 23.5967,
+        "sma50": 22.1776,
+        "sma200": 23.5914,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -3254,8 +3255,8 @@
       },
       "volume": {
         "avg_3m": 885154.0,
-        "last_day": 732173.0,
-        "multiplier": 0.827
+        "last_day": 991280.0,
+        "multiplier": 1.12
       },
       "support_resistance": {
         "support": 19.54,
@@ -3268,6 +3269,11 @@
           },
           {
             "price": 19.57,
+            "strength": "Strong",
+            "touches": 2
+          },
+          {
+            "price": 21.072,
             "strength": "Strong",
             "touches": 2
           }
@@ -3301,23 +3307,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 19.106,
-        "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
-        "entry_source": "BB Lower Band",
-        "stop_loss": 18.341,
-        "tp1": 19.297,
-        "tp2": 19.488,
-        "tp3": 20.252,
+        "entry_price": 21.2,
+        "entry_action": "CHASE — NO CLEAN PULLBACK",
+        "entry_source": "Fallback (no clean setup)",
+        "stop_loss": 20.352,
+        "tp1": 21.412,
+        "tp2": 21.624,
+        "tp3": 22.472,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Watch",
-        "confidence": 33.0,
-        "medium_price": 20.559,
-        "low_price": 19.059,
-        "high_price": 22.352
+        "confidence": 23.0,
+        "medium_price": 21.259,
+        "low_price": 19.762,
+        "high_price": 23.215
       },
       "intraday": {
         "score": null,
@@ -3336,7 +3342,7 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
@@ -3347,37 +3353,37 @@
     },
     {
       "ticker": "EGAL",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 36.87,
+      "score": 33.69,
       "score_breakdown": {
-        "trend": 3.9,
-        "macd": 4.27,
+        "trend": 0.0,
+        "macd": 4.57,
         "rsi": 5.4,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 5.41,
+        "support": 5.82,
         "vwap": 3.2,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 279.52,
+        "current_egp": 279.05,
         "current_usd": 5.1286,
         "fair_value_egp": 820.0229,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 41.15,
-        "adx": 26.27,
+        "rsi": 40.69,
+        "adx": 24.35,
         "mfi": 62.32,
-        "macd": -7.0228,
-        "macd_signal": -8.0119,
+        "macd": -6.0526,
+        "macd_signal": -7.3815,
         "macd_bullish": true,
-        "sma50": 297.3344,
-        "sma200": 312.0338,
+        "sma50": 296.3732,
+        "sma200": 312.2092,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -3385,8 +3391,8 @@
       },
       "volume": {
         "avg_3m": 214838.0,
-        "last_day": 46776.0,
-        "multiplier": 0.218
+        "last_day": 49842.0,
+        "multiplier": 0.232
       },
       "support_resistance": {
         "support": 277.7121,
@@ -3437,23 +3443,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 279.52,
+        "entry_price": 279.05,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 268.339,
-        "tp1": 282.315,
-        "tp2": 285.11,
-        "tp3": 296.291,
+        "stop_loss": 267.888,
+        "tp1": 281.841,
+        "tp2": 284.631,
+        "tp3": 295.793,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 35.0,
-        "medium_price": 279.261,
-        "low_price": 268.625,
-        "high_price": 285.586
+        "confidence": 43.0,
+        "medium_price": 279.022,
+        "low_price": 268.371,
+        "high_price": 285.003
       },
       "intraday": {
         "score": null,
@@ -3483,37 +3489,37 @@
     },
     {
       "ticker": "SWDY",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 35.71,
+      "score": 41.23,
       "score_breakdown": {
-        "trend": 10.61,
-        "macd": 0.0,
+        "trend": 10.72,
+        "macd": 3.81,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 3.2,
+        "vwap": 4.8,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 110.37,
+        "current_egp": 110.93,
         "current_usd": 2.0595,
         "fair_value_egp": 178.753,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.04,
-        "adx": 10.1,
+        "rsi": 44.86,
+        "adx": 8.94,
         "mfi": 61.36,
-        "macd": -1.4707,
-        "macd_signal": -1.406,
-        "macd_bullish": false,
-        "sma50": 113.9482,
-        "sma200": 101.7142,
+        "macd": -1.3437,
+        "macd_signal": -1.397,
+        "macd_bullish": true,
+        "sma50": 113.9548,
+        "sma200": 102.0481,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -3521,8 +3527,8 @@
       },
       "volume": {
         "avg_3m": 1267874.0,
-        "last_day": 349204.0,
-        "multiplier": 0.275
+        "last_day": 56996.0,
+        "multiplier": 0.045
       },
       "support_resistance": {
         "support": 106.5,
@@ -3553,7 +3559,7 @@
           {
             "price": 112.163,
             "strength": "Strong",
-            "touches": 11
+            "touches": 10
           },
           {
             "price": 114.794,
@@ -3573,23 +3579,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 110.37,
+        "entry_price": 110.93,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 105.955,
-        "tp1": 111.474,
-        "tp2": 112.577,
-        "tp3": 116.992,
+        "stop_loss": 106.493,
+        "tp1": 112.039,
+        "tp2": 113.149,
+        "tp3": 117.586,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 95.0,
-        "medium_price": 112.681,
-        "low_price": 110.222,
-        "high_price": 113.01
+        "confidence": 91.0,
+        "medium_price": 113.261,
+        "low_price": 110.797,
+        "high_price": 113.566
       },
       "intraday": {
         "score": null,
@@ -3614,18 +3620,18 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "AMOC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 36.62,
+      "score": 37.0,
       "score_breakdown": {
-        "trend": 10.18,
-        "macd": 4.72,
+        "trend": 10.2,
+        "macd": 5.07,
         "rsi": 5.4,
         "volume": 0.22,
         "adi": 0.0,
@@ -3635,21 +3641,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 11.23,
+        "current_egp": 11.25,
         "current_usd": 0.2041,
         "fair_value_egp": 34.0415,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.6,
-        "adx": 28.92,
+        "rsi": 44.21,
+        "adx": 26.49,
         "mfi": 56.03,
-        "macd": -0.3719,
-        "macd_signal": -0.4692,
+        "macd": -0.3017,
+        "macd_signal": -0.4144,
         "macd_bullish": true,
-        "sma50": 12.3484,
-        "sma200": 10.423,
+        "sma50": 12.2518,
+        "sma200": 10.4608,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -3657,8 +3663,8 @@
       },
       "volume": {
         "avg_3m": 8355977.0,
-        "last_day": 3637195.0,
-        "multiplier": 0.435
+        "last_day": 1976878.0,
+        "multiplier": 0.237
       },
       "support_resistance": {
         "support": 10.65,
@@ -3687,12 +3693,12 @@
             "touches": 14
           },
           {
-            "price": 12.937,
+            "price": 13.927,
             "strength": "Strong",
-            "touches": 7
+            "touches": 9
           },
           {
-            "price": 13.86,
+            "price": 12.937,
             "strength": "Strong",
             "touches": 7
           },
@@ -3709,23 +3715,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 11.23,
+        "entry_price": 11.25,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 10.781,
-        "tp1": 11.342,
-        "tp2": 11.455,
-        "tp3": 11.904,
+        "stop_loss": 10.8,
+        "tp1": 11.363,
+        "tp2": 11.475,
+        "tp3": 11.925,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
         "signal": "Watch",
-        "confidence": 30.0,
-        "medium_price": 11.248,
-        "low_price": 10.769,
-        "high_price": 11.895
+        "confidence": 26.0,
+        "medium_price": 11.265,
+        "low_price": 10.774,
+        "high_price": 11.9
       },
       "intraday": {
         "score": null,
@@ -3755,37 +3761,37 @@
     },
     {
       "ticker": "EGAS",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 20.98,
+      "score": 27.04,
       "score_breakdown": {
         "trend": 0.0,
         "macd": 0.0,
-        "rsi": 5.4,
+        "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 5.48,
+        "support": 4.34,
         "vwap": 0.8,
-        "volume_profile": 1.8,
+        "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 45.36,
+        "current_egp": 45.57,
         "current_usd": 0.8467,
         "fair_value_egp": 54.2113,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 34.84,
-        "adx": 17.08,
+        "rsi": 36.9,
+        "adx": 17.01,
         "mfi": 63.2,
-        "macd": -1.0768,
-        "macd_signal": -0.962,
+        "macd": -1.0113,
+        "macd_signal": -0.9853,
         "macd_bullish": false,
-        "sma50": 48.0918,
-        "sma200": 50.1939,
+        "sma50": 47.8554,
+        "sma200": 50.2183,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -3793,17 +3799,17 @@
       },
       "volume": {
         "avg_3m": 79137.0,
-        "last_day": 28026.0,
-        "multiplier": 0.354
+        "last_day": 17751.0,
+        "multiplier": 0.224
       },
       "support_resistance": {
         "support": 45.08,
         "resistance": 51.3704,
         "support_levels": [
           {
-            "price": 45.08,
+            "price": 45.155,
             "strength": "Strong",
-            "touches": 5
+            "touches": 4
           },
           {
             "price": 43.81,
@@ -3845,13 +3851,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 45.36,
+        "entry_price": 45.57,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 43.546,
-        "tp1": 45.814,
-        "tp2": 46.267,
-        "tp3": 48.082,
+        "stop_loss": 43.747,
+        "tp1": 46.026,
+        "tp2": 46.481,
+        "tp3": 48.304,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -3859,9 +3865,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 89.0,
-        "medium_price": 47.01,
-        "low_price": 44.695,
-        "high_price": 50.263
+        "medium_price": 47.251,
+        "low_price": 44.896,
+        "high_price": 50.511
       },
       "intraday": {
         "score": null,
@@ -3886,17 +3892,17 @@
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ZEOT",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 49.04,
+      "score": 48.92,
       "score_breakdown": {
-        "trend": 23.94,
+        "trend": 23.82,
         "macd": 0.0,
         "rsi": 9.0,
         "volume": 0.0,
@@ -3907,21 +3913,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 12.92,
+        "current_egp": 12.91,
         "current_usd": 0.2427,
         "fair_value_egp": 13.2266,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 52.03,
-        "adx": 22.34,
+        "rsi": 51.87,
+        "adx": 20.64,
         "mfi": 68.22,
-        "macd": 0.2101,
-        "macd_signal": 0.2586,
+        "macd": 0.1649,
+        "macd_signal": 0.2282,
         "macd_bullish": false,
-        "sma50": 12.0706,
-        "sma200": 11.1808,
+        "sma50": 12.1382,
+        "sma200": 11.2396,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -3929,8 +3935,8 @@
       },
       "volume": {
         "avg_3m": 1067658.0,
-        "last_day": 500738.0,
-        "multiplier": 0.469
+        "last_day": 355728.0,
+        "multiplier": 0.333
       },
       "support_resistance": {
         "support": 11.7,
@@ -3939,7 +3945,7 @@
           {
             "price": 12.798,
             "strength": "Strong",
-            "touches": 12
+            "touches": 13
           },
           {
             "price": 10.707,
@@ -3991,23 +3997,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 12.92,
+        "entry_price": 12.91,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 12.172,
-        "tp1": 13.049,
-        "tp2": 13.178,
-        "tp3": 13.695,
-        "tp1_rr": 0.17,
-        "tp2_rr": 0.35,
-        "tp3_rr": 1.04
+        "stop_loss": 12.2,
+        "tp1": 13.039,
+        "tp2": 13.168,
+        "tp3": 13.685,
+        "tp1_rr": 0.18,
+        "tp2_rr": 0.36,
+        "tp3_rr": 1.09
       },
       "ml": {
         "signal": "Buy",
         "confidence": 83.0,
-        "medium_price": 13.506,
-        "low_price": 12.39,
-        "high_price": 14.984
+        "medium_price": 13.481,
+        "low_price": 12.367,
+        "high_price": 14.81
       },
       "intraday": {
         "score": null,
@@ -4032,42 +4038,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "AXPH",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 29.55,
+      "score": 32.18,
       "score_breakdown": {
         "trend": 3.9,
-        "macd": 0.0,
+        "macd": 3.88,
         "rsi": 5.4,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 5.75,
+        "support": 4.49,
         "vwap": 1.6,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 1206.12,
+        "current_egp": 1212.28,
         "current_usd": 22.5918,
         "fair_value_egp": 1224.5903,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 28.28,
-        "adx": 38.2,
+        "rsi": 31.13,
+        "adx": 38.16,
         "mfi": 61.04,
-        "macd": -39.2988,
-        "macd_signal": -39.1994,
-        "macd_bullish": false,
-        "sma50": 1316.6682,
-        "sma200": 1229.466,
+        "macd": -36.4445,
+        "macd_signal": -38.4635,
+        "macd_bullish": true,
+        "sma50": 1312.8306,
+        "sma200": 1233.6623,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -4075,8 +4081,8 @@
       },
       "volume": {
         "avg_3m": 3038.0,
-        "last_day": 1068.0,
-        "multiplier": 0.352
+        "last_day": 1306.0,
+        "multiplier": 0.43
       },
       "support_resistance": {
         "support": 1200.0,
@@ -4127,13 +4133,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 1206.12,
+        "entry_price": 1212.28,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 1157.875,
-        "tp1": 1218.181,
-        "tp2": 1230.242,
-        "tp3": 1278.487,
+        "stop_loss": 1163.789,
+        "tp1": 1224.403,
+        "tp2": 1236.526,
+        "tp3": 1285.017,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -4141,9 +4147,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 96.0,
-        "medium_price": 1274.728,
-        "low_price": 1211.015,
-        "high_price": 1333.735
+        "medium_price": 1281.144,
+        "low_price": 1221.095,
+        "high_price": 1342.508
       },
       "intraday": {
         "score": null,
@@ -4168,42 +4174,42 @@
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "CPCI",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 23.0,
+      "score": 32.92,
       "score_breakdown": {
-        "trend": 3.9,
-        "macd": 0.0,
+        "trend": 9.15,
+        "macd": 3.87,
         "rsi": 5.4,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 0.8,
+        "vwap": 1.6,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 463.18,
+        "current_egp": 464.62,
         "current_usd": 8.6214,
         "fair_value_egp": 483.6464,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 31.69,
-        "adx": 49.67,
+        "rsi": 33.01,
+        "adx": 47.66,
         "mfi": 64.98,
-        "macd": -26.1837,
-        "macd_signal": -25.7548,
-        "macd_bullish": false,
-        "sma50": 548.539,
-        "sma200": 451.1086,
+        "macd": -24.0408,
+        "macd_signal": -25.3024,
+        "macd_bullish": true,
+        "sma50": 543.6486,
+        "sma200": 453.2638,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -4211,8 +4217,8 @@
       },
       "volume": {
         "avg_3m": 6984.0,
-        "last_day": 1168.0,
-        "multiplier": 0.167
+        "last_day": 5167.0,
+        "multiplier": 0.74
       },
       "support_resistance": {
         "support": 431.2,
@@ -4230,6 +4236,11 @@
           }
         ],
         "resistance_levels": [
+          {
+            "price": 580.0,
+            "strength": "Strong",
+            "touches": 16
+          },
           {
             "price": 567.656,
             "strength": "Strong",
@@ -4249,32 +4260,27 @@
             "price": 517.821,
             "strength": "Strong",
             "touches": 7
-          },
-          {
-            "price": 507.825,
-            "strength": "Strong",
-            "touches": 3
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 431.2,
-        "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
-        "entry_source": "Support (Medium)",
-        "stop_loss": 413.952,
-        "tp1": 435.512,
-        "tp2": 439.824,
-        "tp3": 457.072,
-        "tp1_rr": 0.25,
-        "tp2_rr": 0.5,
-        "tp3_rr": 1.5
+        "entry_price": 453.94,
+        "entry_action": "WAIT FOR PULLBACK",
+        "entry_source": "VP VA Low",
+        "stop_loss": 434.949,
+        "tp1": 458.479,
+        "tp2": 463.019,
+        "tp3": 481.176,
+        "tp1_rr": 0.24,
+        "tp2_rr": 0.48,
+        "tp3_rr": 1.43
       },
       "ml": {
         "signal": "Buy",
-        "confidence": 56.0,
-        "medium_price": 478.509,
-        "low_price": 443.444,
-        "high_price": 493.76
+        "confidence": 40.0,
+        "medium_price": 475.56,
+        "low_price": 444.722,
+        "high_price": 493.31
       },
       "intraday": {
         "score": null,
@@ -4299,18 +4305,18 @@
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ISPH",
-      "run_date": "2026-12-29",
-      "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 29.31,
+      "run_date": "2026-12-30",
+      "recommendation": "Watch",
+      "recommendation_basis": "1 Buy (ML), others disagree",
+      "score": 29.91,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.21,
+        "macd": 4.81,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
@@ -4320,21 +4326,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 9.55,
+        "current_egp": 9.64,
         "current_usd": 0.1761,
         "fair_value_egp": 25.7124,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 44.77,
-        "adx": 28.31,
+        "rsi": 47.18,
+        "adx": 25.93,
         "mfi": 61.35,
-        "macd": -0.2035,
-        "macd_signal": -0.2295,
+        "macd": -0.1617,
+        "macd_signal": -0.2084,
         "macd_bullish": true,
-        "sma50": 9.9496,
-        "sma200": 11.2892,
+        "sma50": 9.9102,
+        "sma200": 11.273,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -4342,8 +4348,8 @@
       },
       "volume": {
         "avg_3m": 4528784.0,
-        "last_day": 742295.0,
-        "multiplier": 0.164
+        "last_day": 1445733.0,
+        "multiplier": 0.319
       },
       "support_resistance": {
         "support": 9.14,
@@ -4372,14 +4378,14 @@
             "touches": 9
           },
           {
-            "price": 11.816,
+            "price": 9.774,
             "strength": "Strong",
             "touches": 6
           },
           {
-            "price": 9.774,
+            "price": 11.816,
             "strength": "Strong",
-            "touches": 5
+            "touches": 6
           },
           {
             "price": 10.015,
@@ -4389,23 +4395,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 9.55,
+        "entry_price": 9.64,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 9.168,
-        "tp1": 9.646,
-        "tp2": 9.741,
-        "tp3": 10.123,
+        "stop_loss": 9.254,
+        "tp1": 9.736,
+        "tp2": 9.833,
+        "tp3": 10.218,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
-        "signal": "Watch",
-        "confidence": 32.0,
-        "medium_price": 9.574,
-        "low_price": 8.834,
-        "high_price": 9.995
+        "signal": "Buy",
+        "confidence": 39.0,
+        "medium_price": 9.819,
+        "low_price": 9.019,
+        "high_price": 10.14
       },
       "intraday": {
         "score": null,
@@ -4435,51 +4441,56 @@
     },
     {
       "ticker": "MCRO",
-      "run_date": "2026-12-29",
-      "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 34.29,
+      "run_date": "2026-12-30",
+      "recommendation": "Watch",
+      "recommendation_basis": "1 Buy (ML), others disagree",
+      "score": 33.94,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.48,
+        "macd": 5.64,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 2.92,
-        "vwap": 3.2,
-        "volume_profile": 7.2,
+        "support": 0.0,
+        "vwap": 6.4,
+        "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 1.22,
+        "current_egp": 1.26,
         "current_usd": 0.0225,
-        "fair_value_egp": 0.9392,
+        "fair_value_egp": 0.9927,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 45.96,
-        "adx": 18.44,
+        "rsi": 53.13,
+        "adx": 17.37,
         "mfi": 64.5,
-        "macd": -0.029,
-        "macd_signal": -0.0346,
+        "macd": -0.0184,
+        "macd_signal": -0.0296,
         "macd_bullish": true,
-        "sma50": 1.2774,
-        "sma200": 1.355,
+        "sma50": 1.2732,
+        "sma200": 1.3543,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
-        "regime": "ranging"
+        "regime": "transitioning"
       },
       "volume": {
         "avg_3m": 29218387.0,
-        "last_day": 10727665.0,
-        "multiplier": 0.367
+        "last_day": 25265450.0,
+        "multiplier": 0.865
       },
       "support_resistance": {
         "support": 1.2,
         "resistance": 1.25,
         "support_levels": [
+          {
+            "price": 1.25,
+            "strength": "Strong",
+            "touches": 7
+          },
           {
             "price": 1.213,
             "strength": "Strong",
@@ -4508,11 +4519,6 @@
             "touches": 7
           },
           {
-            "price": 1.25,
-            "strength": "Strong",
-            "touches": 6
-          },
-          {
             "price": 1.445,
             "strength": "Strong",
             "touches": 6
@@ -4521,27 +4527,32 @@
             "price": 1.522,
             "strength": "Strong",
             "touches": 4
+          },
+          {
+            "price": 1.303,
+            "strength": "Strong",
+            "touches": 3
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 1.22,
+        "entry_price": 1.26,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 1.171,
-        "tp1": 1.232,
-        "tp2": 1.244,
-        "tp3": 1.293,
-        "tp1_rr": 0.25,
-        "tp2_rr": 0.5,
-        "tp3_rr": 1.49
+        "stop_loss": 1.205,
+        "tp1": 1.273,
+        "tp2": 1.285,
+        "tp3": 1.336,
+        "tp1_rr": 0.23,
+        "tp2_rr": 0.46,
+        "tp3_rr": 1.37
       },
       "ml": {
-        "signal": "Watch",
-        "confidence": 34.0,
-        "medium_price": 1.224,
-        "low_price": 1.182,
-        "high_price": 1.263
+        "signal": "Buy",
+        "confidence": 46.0,
+        "medium_price": 1.277,
+        "low_price": 1.222,
+        "high_price": 1.295
       },
       "intraday": {
         "score": null,
@@ -4560,48 +4571,48 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "RMDA",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 41.39,
+      "score": 43.28,
       "score_breakdown": {
-        "trend": 3.9,
-        "macd": 4.58,
+        "trend": 9.31,
+        "macd": 5.46,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 6.01,
-        "vwap": 3.2,
+        "support": 0.0,
+        "vwap": 4.8,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 4.96,
+        "current_egp": 5.04,
         "current_usd": 0.0919,
         "fair_value_egp": 3.8083,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 46.14,
-        "adx": 18.63,
+        "rsi": 51.64,
+        "adx": 16.57,
         "mfi": 66.13,
-        "macd": -0.0689,
-        "macd_signal": -0.0841,
+        "macd": -0.0477,
+        "macd_signal": -0.0729,
         "macd_bullish": true,
-        "sma50": 5.1194,
-        "sma200": 5.1785,
+        "sma50": 5.113,
+        "sma200": 5.1823,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -4609,8 +4620,8 @@
       },
       "volume": {
         "avg_3m": 4191526.0,
-        "last_day": 1776320.0,
-        "multiplier": 0.424
+        "last_day": 1318524.0,
+        "multiplier": 0.315
       },
       "support_resistance": {
         "support": 4.94,
@@ -4619,7 +4630,7 @@
           {
             "price": 4.955,
             "strength": "Strong",
-            "touches": 7
+            "touches": 8
           },
           {
             "price": 4.83,
@@ -4641,7 +4652,7 @@
           {
             "price": 5.069,
             "strength": "Strong",
-            "touches": 17
+            "touches": 18
           },
           {
             "price": 5.283,
@@ -4654,25 +4665,25 @@
             "touches": 6
           },
           {
-            "price": 5.535,
+            "price": 6.244,
             "strength": "Strong",
-            "touches": 4
+            "touches": 6
           },
           {
-            "price": 6.036,
+            "price": 5.535,
             "strength": "Strong",
             "touches": 4
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 4.96,
+        "entry_price": 5.04,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 4.762,
-        "tp1": 5.01,
-        "tp2": 5.059,
-        "tp3": 5.258,
+        "stop_loss": 4.838,
+        "tp1": 5.09,
+        "tp2": 5.141,
+        "tp3": 5.342,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -4680,9 +4691,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 76.0,
-        "medium_price": 5.039,
-        "low_price": 4.941,
-        "high_price": 5.139
+        "medium_price": 5.115,
+        "low_price": 5.001,
+        "high_price": 5.245
       },
       "intraday": {
         "score": null,
@@ -4712,14 +4723,14 @@
     },
     {
       "ticker": "POUL",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 26.33,
+      "score": 30.16,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.63,
-        "rsi": 5.4,
+        "macd": 4.86,
+        "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
@@ -4728,21 +4739,21 @@
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 6.28,
+        "current_egp": 6.35,
         "current_usd": 0.1169,
         "fair_value_egp": 29.5372,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 32.16,
-        "adx": 45.09,
+        "rsi": 35.3,
+        "adx": 43.63,
         "mfi": 58.86,
-        "macd": -0.4535,
-        "macd_signal": -0.5598,
+        "macd": -0.3851,
+        "macd_signal": -0.5023,
         "macd_bullish": true,
-        "sma50": 7.8998,
-        "sma200": 9.3571,
+        "sma50": 7.7562,
+        "sma200": 9.3389,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -4750,8 +4761,8 @@
       },
       "volume": {
         "avg_3m": 8027348.0,
-        "last_day": 3149251.0,
-        "multiplier": 0.392
+        "last_day": 2777826.0,
+        "multiplier": 0.346
       },
       "support_resistance": {
         "support": 5.91,
@@ -4801,9 +4812,9 @@
       "ml": {
         "signal": "Avoid",
         "confidence": 16.0,
-        "medium_price": 5.578,
-        "low_price": 5.681,
-        "high_price": 6.8
+        "medium_price": 5.64,
+        "low_price": 5.745,
+        "high_price": 6.876
       },
       "intraday": {
         "score": null,
@@ -4828,42 +4839,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ORWE",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 29.92,
+      "score": 33.72,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.82,
+        "macd": 5.22,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 3.2,
-        "volume_profile": 5.4,
+        "vwap": 4.8,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 23.12,
+        "current_egp": 23.34,
         "current_usd": 0.4316,
         "fair_value_egp": 42.017,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.08,
-        "adx": 15.1,
+        "rsi": 46.9,
+        "adx": 13.23,
         "mfi": 58.5,
-        "macd": -0.3965,
-        "macd_signal": -0.5119,
+        "macd": -0.3132,
+        "macd_signal": -0.447,
         "macd_bullish": true,
-        "sma50": 24.198,
-        "sma200": 24.2303,
+        "sma50": 24.0874,
+        "sma200": 24.2439,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -4871,13 +4882,18 @@
       },
       "volume": {
         "avg_3m": 955222.0,
-        "last_day": 169385.0,
-        "multiplier": 0.177
+        "last_day": 225097.0,
+        "multiplier": 0.236
       },
       "support_resistance": {
         "support": 22.65,
         "resistance": 23.47,
         "support_levels": [
+          {
+            "price": 23.155,
+            "strength": "Strong",
+            "touches": 9
+          },
           {
             "price": 22.598,
             "strength": "Strong",
@@ -4896,11 +4912,6 @@
             "touches": 15
           },
           {
-            "price": 23.155,
-            "strength": "Strong",
-            "touches": 9
-          },
-          {
             "price": 25.443,
             "strength": "Strong",
             "touches": 9
@@ -4914,17 +4925,22 @@
             "price": 24.735,
             "strength": "Strong",
             "touches": 6
+          },
+          {
+            "price": 27.426,
+            "strength": "Strong",
+            "touches": 7
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 23.12,
+        "entry_price": 23.34,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 22.195,
-        "tp1": 23.351,
-        "tp2": 23.582,
-        "tp3": 24.507,
+        "stop_loss": 22.406,
+        "tp1": 23.573,
+        "tp2": 23.807,
+        "tp3": 24.74,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -4953,7 +4969,7 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "bearish",
+        "candle_signal": "neutral",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
@@ -4964,46 +4980,46 @@
     },
     {
       "ticker": "AMIA",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 40.23,
+      "score": 40.1,
       "score_breakdown": {
-        "trend": 11.11,
-        "macd": 3.66,
-        "rsi": 7.2,
+        "trend": 10.87,
+        "macd": 3.83,
+        "rsi": 5.4,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 4.55,
+        "support": 6.3,
         "vwap": 0.8,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 14.14,
+        "current_egp": 14.04,
         "current_usd": 0.2635,
         "fair_value_egp": null,
         "fair_value_method": "N/A",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 30.29,
-        "adx": 38.09,
+        "rsi": 30.18,
+        "adx": 36.47,
         "mfi": 64.13,
-        "macd": -0.5928,
-        "macd_signal": -0.5997,
+        "macd": -0.5627,
+        "macd_signal": -0.5878,
         "macd_bullish": true,
-        "sma50": 16.1534,
-        "sma200": 12.5577,
+        "sma50": 15.9942,
+        "sma200": 12.6562,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
-        "regime": "trending"
+        "regime": "trending_down"
       },
       "volume": {
         "avg_3m": 714158.0,
-        "last_day": 415202.0,
-        "multiplier": 0.581
+        "last_day": 634708.0,
+        "multiplier": 0.889
       },
       "support_resistance": {
         "support": 14.0,
@@ -5012,17 +5028,22 @@
           {
             "price": 14.035,
             "strength": "Strong",
-            "touches": 3
+            "touches": 4
           }
         ],
         "resistance_levels": [
           {
-            "price": 17.129,
+            "price": 15.922,
             "strength": "Strong",
             "touches": 6
           },
           {
-            "price": 14.265,
+            "price": 17.125,
+            "strength": "Strong",
+            "touches": 6
+          },
+          {
+            "price": 14.255,
             "strength": "Strong",
             "touches": 5
           },
@@ -5035,32 +5056,27 @@
             "price": 14.5,
             "strength": "Strong",
             "touches": 4
-          },
-          {
-            "price": 15.837,
-            "strength": "Strong",
-            "touches": 4
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 14.14,
+        "entry_price": 14.04,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 13.569,
-        "tp1": 14.281,
-        "tp2": 14.423,
-        "tp3": 14.988,
-        "tp1_rr": 0.25,
-        "tp2_rr": 0.5,
-        "tp3_rr": 1.49
+        "stop_loss": 13.461,
+        "tp1": 14.18,
+        "tp2": 14.321,
+        "tp3": 14.882,
+        "tp1_rr": 0.24,
+        "tp2_rr": 0.48,
+        "tp3_rr": 1.45
       },
       "ml": {
         "signal": "Avoid",
         "confidence": 0.0,
-        "medium_price": 13.593,
-        "low_price": 12.791,
-        "high_price": 15.276
+        "medium_price": 13.497,
+        "low_price": 12.7,
+        "high_price": 15.168
       },
       "intraday": {
         "score": null,
@@ -5071,56 +5087,56 @@
         "ad_score": null
       },
       "holding": {
-        "label": "2-9 days (Time Exit)",
-        "exit_strategy": "time_exit",
-        "days_min": 2,
-        "days_max": 9,
-        "days_target": 8,
+        "label": "3-12 days (Trail Stop)",
+        "exit_strategy": "trail_stop",
+        "days_min": 3,
+        "days_max": 12,
+        "days_target": 11,
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bearish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ETRS",
-      "run_date": "2026-12-29",
-      "recommendation": "Strong Buy",
-      "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX70 Neutral]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
-      "score": 60.67,
+      "run_date": "2026-12-30",
+      "recommendation": "Watch",
+      "recommendation_basis": "Score 51.8 < tradeable floor 60 — Buy shown as Watch",
+      "score": 51.75,
       "score_breakdown": {
-        "trend": 23.63,
-        "macd": 5.05,
+        "trend": 23.15,
+        "macd": 0.0,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 3.5,
         "support": 0.0,
-        "vwap": 4.8,
-        "volume_profile": 7.2,
+        "vwap": 3.2,
+        "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 11.56,
+        "current_egp": 11.41,
         "current_usd": 0.2123,
         "fair_value_egp": 11.575,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 58.96,
-        "adx": 20.2,
+        "rsi": 54.17,
+        "adx": 20.49,
         "mfi": 66.91,
-        "macd": 0.154,
-        "macd_signal": 0.1399,
-        "macd_bullish": true,
-        "sma50": 10.9764,
-        "sma200": 9.875,
+        "macd": 0.1357,
+        "macd_signal": 0.1403,
+        "macd_bullish": false,
+        "sma50": 11.0066,
+        "sma200": 9.9184,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -5128,8 +5144,8 @@
       },
       "volume": {
         "avg_3m": 1672225.0,
-        "last_day": 329049.0,
-        "multiplier": 0.197
+        "last_day": 365678.0,
+        "multiplier": 0.219
       },
       "support_resistance": {
         "support": 10.86,
@@ -5146,11 +5162,6 @@
             "touches": 15
           },
           {
-            "price": 11.535,
-            "strength": "Strong",
-            "touches": 12
-          },
-          {
             "price": 10.698,
             "strength": "Strong",
             "touches": 13
@@ -5159,9 +5170,19 @@
             "price": 10.319,
             "strength": "Strong",
             "touches": 6
+          },
+          {
+            "price": 9.865,
+            "strength": "Medium",
+            "touches": 2
           }
         ],
         "resistance_levels": [
+          {
+            "price": 11.535,
+            "strength": "Strong",
+            "touches": 12
+          },
           {
             "price": 11.76,
             "strength": "Strong",
@@ -5170,13 +5191,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 11.56,
+        "entry_price": 11.41,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 11.098,
-        "tp1": 11.676,
-        "tp2": 11.791,
-        "tp3": 12.254,
+        "stop_loss": 10.954,
+        "tp1": 11.524,
+        "tp2": 11.638,
+        "tp3": 12.095,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -5184,9 +5205,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 48.0,
-        "medium_price": 12.005,
-        "low_price": 10.949,
-        "high_price": 12.428
+        "medium_price": 11.849,
+        "low_price": 10.807,
+        "high_price": 12.266
       },
       "intraday": {
         "score": null,
@@ -5211,42 +5232,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "MTIE",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 32.55,
+      "score": 30.38,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 3.96,
+        "macd": 5.28,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 5.09,
-        "vwap": 1.6,
+        "support": 0.0,
+        "vwap": 3.2,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 6.46,
+        "current_egp": 6.7,
         "current_usd": 0.1204,
         "fair_value_egp": 4.1786,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 43.38,
-        "adx": 9.8,
+        "rsi": 52.71,
+        "adx": 11.07,
         "mfi": 61.16,
-        "macd": -0.1048,
-        "macd_signal": -0.1122,
+        "macd": -0.0688,
+        "macd_signal": -0.0999,
         "macd_bullish": true,
-        "sma50": 6.7612,
-        "sma200": 7.4281,
+        "sma50": 6.7274,
+        "sma200": 7.4304,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -5254,8 +5275,8 @@
       },
       "volume": {
         "avg_3m": 3827646.0,
-        "last_day": 525102.0,
-        "multiplier": 0.137
+        "last_day": 2598638.0,
+        "multiplier": 0.679
       },
       "support_resistance": {
         "support": 6.41,
@@ -5264,7 +5285,12 @@
           {
             "price": 6.426,
             "strength": "Strong",
-            "touches": 9
+            "touches": 8
+          },
+          {
+            "price": 6.633,
+            "strength": "Strong",
+            "touches": 7
           },
           {
             "price": 6.203,
@@ -5279,22 +5305,22 @@
         ],
         "resistance_levels": [
           {
+            "price": 8.064,
+            "strength": "Strong",
+            "touches": 9
+          },
+          {
+            "price": 8.293,
+            "strength": "Strong",
+            "touches": 7
+          },
+          {
             "price": 7.094,
             "strength": "Strong",
             "touches": 6
           },
           {
-            "price": 6.633,
-            "strength": "Strong",
-            "touches": 6
-          },
-          {
             "price": 7.257,
-            "strength": "Strong",
-            "touches": 5
-          },
-          {
-            "price": 8.03,
             "strength": "Strong",
             "touches": 5
           },
@@ -5306,16 +5332,16 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 6.46,
-        "entry_action": "CHASE — NO CLEAN PULLBACK",
-        "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 6.202,
-        "tp1": 6.525,
-        "tp2": 6.589,
-        "tp3": 6.848,
-        "tp1_rr": 0.25,
-        "tp2_rr": 0.5,
-        "tp3_rr": 1.5
+        "entry_price": 6.203,
+        "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
+        "entry_source": "Support (Strong)",
+        "stop_loss": 5.92,
+        "tp1": 6.265,
+        "tp2": 6.327,
+        "tp3": 6.575,
+        "tp1_rr": 0.22,
+        "tp2_rr": 0.44,
+        "tp3_rr": 1.32
       },
       "ml": {
         "signal": "Watch",
@@ -5347,42 +5373,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "TALM",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
-      "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 44.03,
+      "recommendation_basis": "Score 52.7 < tradeable floor 60 — Buy shown as Watch",
+      "score": 52.72,
       "score_breakdown": {
-        "trend": 11.22,
-        "macd": 4.21,
+        "trend": 16.73,
+        "macd": 5.68,
         "rsi": 9.0,
-        "volume": 0.0,
+        "volume": 0.12,
         "adi": 3.5,
         "support": 0.0,
-        "vwap": 3.2,
+        "vwap": 4.8,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 19.6,
+        "current_egp": 19.85,
         "current_usd": 0.3672,
         "fair_value_egp": 16.7481,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 48.2,
-        "adx": 12.67,
+        "rsi": 52.45,
+        "adx": 11.75,
         "mfi": 69.13,
-        "macd": -0.1522,
-        "macd_signal": -0.1716,
+        "macd": -0.0907,
+        "macd_signal": -0.1473,
         "macd_bullish": true,
-        "sma50": 19.7654,
-        "sma200": 17.7804,
+        "sma50": 19.7724,
+        "sma200": 17.8286,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -5390,13 +5416,18 @@
       },
       "volume": {
         "avg_3m": 795688.0,
-        "last_day": 269389.0,
-        "multiplier": 0.339
+        "last_day": 841897.0,
+        "multiplier": 1.058
       },
       "support_resistance": {
         "support": 19.15,
         "resistance": 19.59,
         "support_levels": [
+          {
+            "price": 19.642,
+            "strength": "Strong",
+            "touches": 14
+          },
           {
             "price": 19.16,
             "strength": "Strong",
@@ -5416,11 +5447,6 @@
             "price": 17.9,
             "strength": "Strong",
             "touches": 5
-          },
-          {
-            "price": 17.055,
-            "strength": "Strong",
-            "touches": 3
           }
         ],
         "resistance_levels": [
@@ -5428,11 +5454,6 @@
             "price": 20.002,
             "strength": "Strong",
             "touches": 18
-          },
-          {
-            "price": 19.642,
-            "strength": "Strong",
-            "touches": 14
           },
           {
             "price": 20.707,
@@ -5448,17 +5469,22 @@
             "price": 22.015,
             "strength": "Strong",
             "touches": 4
+          },
+          {
+            "price": 23.5,
+            "strength": "Weak",
+            "touches": 1
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 19.6,
+        "entry_price": 19.85,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 18.816,
-        "tp1": 19.796,
-        "tp2": 19.992,
-        "tp3": 20.776,
+        "stop_loss": 19.056,
+        "tp1": 20.049,
+        "tp2": 20.247,
+        "tp3": 21.041,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -5466,9 +5492,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 61.0,
-        "medium_price": 19.865,
-        "low_price": 18.9,
-        "high_price": 21.052
+        "medium_price": 20.119,
+        "low_price": 19.141,
+        "high_price": 21.321
       },
       "intraday": {
         "score": null,
@@ -5487,48 +5513,48 @@
         "personalized": true
       },
       "patterns": {
-        "candle_signal": "neutral",
+        "candle_signal": "bullish",
         "chartscan_signal": "N/A",
         "chartscan_confidence": null
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "OLFI",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 46.82,
+      "score": 48.89,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.72,
+        "macd": 5.68,
         "rsi": 9.0,
         "volume": 10.0,
         "adi": 0.0,
-        "support": 7.0,
-        "vwap": 3.2,
+        "support": 6.52,
+        "vwap": 4.8,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 19.58,
+        "current_egp": 19.65,
         "current_usd": 0.35,
         "fair_value_egp": 28.9921,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 50.61,
-        "adx": 35.19,
+        "rsi": 51.95,
+        "adx": 31.57,
         "mfi": 56.73,
-        "macd": -0.2397,
-        "macd_signal": -0.3028,
+        "macd": -0.1583,
+        "macd_signal": -0.2571,
         "macd_bullish": true,
-        "sma50": 19.7382,
-        "sma200": 21.612,
+        "sma50": 19.7248,
+        "sma200": 21.5921,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -5536,8 +5562,8 @@
       },
       "volume": {
         "avg_3m": 426856.0,
-        "last_day": 103198.0,
-        "multiplier": 0.242
+        "last_day": 241230.0,
+        "multiplier": 0.565
       },
       "support_resistance": {
         "support": 19.5,
@@ -5549,9 +5575,9 @@
             "touches": 10
           },
           {
-            "price": 19.45,
+            "price": 19.601,
             "strength": "Strong",
-            "touches": 9
+            "touches": 3
           },
           {
             "price": 18.5,
@@ -5571,9 +5597,9 @@
         ],
         "resistance_levels": [
           {
-            "price": 19.968,
+            "price": 20.039,
             "strength": "Strong",
-            "touches": 11
+            "touches": 12
           },
           {
             "price": 22.213,
@@ -5598,13 +5624,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 19.58,
+        "entry_price": 19.65,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 18.797,
-        "tp1": 19.776,
-        "tp2": 19.972,
-        "tp3": 20.755,
+        "stop_loss": 18.864,
+        "tp1": 19.846,
+        "tp2": 20.043,
+        "tp3": 20.829,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -5612,9 +5638,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 80.0,
-        "medium_price": 20.009,
-        "low_price": 19.301,
-        "high_price": 20.86
+        "medium_price": 20.091,
+        "low_price": 19.446,
+        "high_price": 20.965
       },
       "intraday": {
         "score": null,
@@ -5639,42 +5665,42 @@
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "SIPC",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 32.66,
+      "score": 30.13,
       "score_breakdown": {
         "trend": 3.9,
-        "macd": 4.13,
+        "macd": 4.53,
         "rsi": 5.4,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 2.94,
+        "support": 0.0,
         "vwap": 1.6,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 4.29,
+        "current_egp": 4.33,
         "current_usd": 0.079,
         "fair_value_egp": null,
         "fair_value_method": "N/A",
         "undervalued": false
       },
       "technicals": {
-        "rsi": 42.28,
-        "adx": 27.11,
+        "rsi": 44.07,
+        "adx": 24.57,
         "mfi": 67.22,
-        "macd": -0.1675,
-        "macd_signal": -0.1855,
+        "macd": -0.1423,
+        "macd_signal": -0.1721,
         "macd_bullish": true,
-        "sma50": 4.7316,
-        "sma200": 4.2863,
+        "sma50": 4.6862,
+        "sma200": 4.2986,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -5682,8 +5708,8 @@
       },
       "volume": {
         "avg_3m": 6876678.0,
-        "last_day": 1664964.0,
-        "multiplier": 0.242
+        "last_day": 1248491.0,
+        "multiplier": 0.182
       },
       "support_resistance": {
         "support": 4.22,
@@ -5692,7 +5718,7 @@
           {
             "price": 4.221,
             "strength": "Strong",
-            "touches": 9
+            "touches": 8
           },
           {
             "price": 4.1,
@@ -5739,23 +5765,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 3.967,
-        "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
-        "entry_source": "BB Lower Band",
-        "stop_loss": 3.765,
-        "tp1": 4.007,
-        "tp2": 4.046,
-        "tp3": 4.205,
-        "tp1_rr": 0.2,
-        "tp2_rr": 0.39,
-        "tp3_rr": 1.18
+        "entry_price": 4.33,
+        "entry_action": "CHASE — NO CLEAN PULLBACK",
+        "entry_source": "Fallback (no clean setup)",
+        "stop_loss": 4.128,
+        "tp1": 4.373,
+        "tp2": 4.417,
+        "tp3": 4.59,
+        "tp1_rr": 0.21,
+        "tp2_rr": 0.43,
+        "tp3_rr": 1.29
       },
       "ml": {
         "signal": "Buy",
         "confidence": 100.0,
-        "medium_price": 4.825,
-        "low_price": 4.161,
-        "high_price": 5.165
+        "medium_price": 4.857,
+        "low_price": 4.224,
+        "high_price": 5.209
       },
       "intraday": {
         "score": null,
@@ -5780,42 +5806,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "MBSC",
-      "run_date": "2026-12-29",
-      "recommendation": "Watch",
-      "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 37.72,
+      "run_date": "2026-12-30",
+      "recommendation": "Avoid",
+      "recommendation_basis": "Base=Avoid, ML=Watch",
+      "score": 44.48,
       "score_breakdown": {
-        "trend": 10.31,
-        "macd": 3.91,
+        "trend": 11.08,
+        "macd": 4.9,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 1.6,
-        "volume_profile": 5.4,
+        "vwap": 4.8,
+        "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 315.54,
+        "current_egp": 324.93,
         "current_usd": 5.8451,
         "fair_value_egp": 701.2467,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 45.2,
-        "adx": 10.93,
+        "rsi": 51.71,
+        "adx": 10.18,
         "mfi": 54.11,
-        "macd": -5.0099,
-        "macd_signal": -5.3125,
+        "macd": -3.7144,
+        "macd_signal": -4.8899,
         "macd_bullish": true,
-        "sma50": 325.4864,
-        "sma200": 302.4135,
+        "sma50": 324.9826,
+        "sma200": 302.8867,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -5823,13 +5849,18 @@
       },
       "volume": {
         "avg_3m": 177958.0,
-        "last_day": 24457.0,
-        "multiplier": 0.137
+        "last_day": 91662.0,
+        "multiplier": 0.515
       },
       "support_resistance": {
         "support": 295.55,
         "resistance": 354.0,
         "support_levels": [
+          {
+            "price": 317.329,
+            "strength": "Strong",
+            "touches": 5
+          },
           {
             "price": 295.55,
             "strength": "Strong",
@@ -5853,9 +5884,9 @@
         ],
         "resistance_levels": [
           {
-            "price": 317.329,
+            "price": 328.0,
             "strength": "Strong",
-            "touches": 5
+            "touches": 6
           },
           {
             "price": 342.889,
@@ -5863,7 +5894,7 @@
             "touches": 6
           },
           {
-            "price": 328.0,
+            "price": 400.3,
             "strength": "Strong",
             "touches": 5
           },
@@ -5880,23 +5911,23 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 315.54,
+        "entry_price": 324.93,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 302.918,
-        "tp1": 318.695,
-        "tp2": 321.851,
-        "tp3": 334.472,
+        "stop_loss": 311.933,
+        "tp1": 328.179,
+        "tp2": 331.429,
+        "tp3": 344.426,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
       },
       "ml": {
-        "signal": "Buy",
-        "confidence": 53.0,
-        "medium_price": 318.732,
-        "low_price": 303.888,
-        "high_price": 350.626
+        "signal": "Watch",
+        "confidence": 26.0,
+        "medium_price": 326.261,
+        "low_price": 314.005,
+        "high_price": 363.972
       },
       "intraday": {
         "score": null,
@@ -5921,42 +5952,42 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ATQA",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 24.21,
+      "score": 29.63,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.31,
+        "macd": 4.33,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
-        "support": 0.0,
+        "support": 5.4,
         "vwap": 1.6,
         "volume_profile": 1.8,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 9.21,
+        "current_egp": 9.27,
         "current_usd": 0.1767,
         "fair_value_egp": 10.2514,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 43.05,
-        "adx": 21.4,
+        "rsi": 44.64,
+        "adx": 19.97,
         "mfi": 64.61,
-        "macd": -0.1815,
-        "macd_signal": -0.2088,
+        "macd": -0.1697,
+        "macd_signal": -0.1963,
         "macd_bullish": true,
-        "sma50": 9.6706,
-        "sma200": 10.0944,
+        "sma50": 9.605,
+        "sma200": 10.1068,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
@@ -5964,8 +5995,8 @@
       },
       "volume": {
         "avg_3m": 4088107.0,
-        "last_day": 1357172.0,
-        "multiplier": 0.332
+        "last_day": 1281595.0,
+        "multiplier": 0.313
       },
       "support_resistance": {
         "support": 9.21,
@@ -6021,13 +6052,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 9.21,
+        "entry_price": 9.27,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 8.842,
-        "tp1": 9.302,
-        "tp2": 9.394,
-        "tp3": 9.763,
+        "stop_loss": 8.899,
+        "tp1": 9.363,
+        "tp2": 9.455,
+        "tp3": 9.826,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -6035,9 +6066,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 100.0,
-        "medium_price": 9.522,
-        "low_price": 9.103,
-        "high_price": 9.368
+        "medium_price": 9.585,
+        "low_price": 9.158,
+        "high_price": 9.432
       },
       "intraday": {
         "score": null,
@@ -6062,51 +6093,51 @@
       },
       "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ISMQ",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Watch",
       "recommendation_basis": "1 Buy (ML), others disagree",
-      "score": 28.28,
+      "score": 30.15,
       "score_breakdown": {
         "trend": 0.0,
-        "macd": 4.78,
+        "macd": 5.05,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 1.6,
+        "vwap": 3.2,
         "volume_profile": 5.4,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 6.56,
+        "current_egp": 6.57,
         "current_usd": 0.1232,
         "fair_value_egp": 7.0995,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 46.19,
-        "adx": 17.95,
+        "rsi": 46.66,
+        "adx": 15.54,
         "mfi": 65.1,
-        "macd": -0.1261,
-        "macd_signal": -0.1613,
+        "macd": -0.1041,
+        "macd_signal": -0.1425,
         "macd_bullish": true,
-        "sma50": 6.851,
-        "sma200": 7.9075,
+        "sma50": 6.8128,
+        "sma200": 7.9004,
         "golden_cross": false,
         "death_cross": true,
         "bb_squeeze": false,
-        "regime": "transitioning"
+        "regime": "trending_down"
       },
       "volume": {
         "avg_3m": 1680318.0,
-        "last_day": 723095.0,
-        "multiplier": 0.43
+        "last_day": 1008424.0,
+        "multiplier": 0.6
       },
       "support_resistance": {
         "support": 6.32,
@@ -6162,13 +6193,13 @@
         ]
       },
       "trade_plan": {
-        "entry_price": 6.56,
+        "entry_price": 6.57,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 6.298,
-        "tp1": 6.626,
-        "tp2": 6.691,
-        "tp3": 6.954,
+        "stop_loss": 6.307,
+        "tp1": 6.636,
+        "tp2": 6.701,
+        "tp3": 6.964,
         "tp1_rr": 0.25,
         "tp2_rr": 0.5,
         "tp3_rr": 1.5
@@ -6176,135 +6207,9 @@
       "ml": {
         "signal": "Buy",
         "confidence": 64.0,
-        "medium_price": 6.796,
-        "low_price": 6.268,
-        "high_price": 7.06
-      },
-      "intraday": {
-        "score": null,
-        "volume_skew": null,
-        "momentum": null,
-        "vwap_score": null,
-        "ad_signal": null,
-        "ad_score": null
-      },
-      "holding": {
-        "label": "2-5 days (Time Exit)",
-        "exit_strategy": "time_exit",
-        "days_min": 2,
-        "days_max": 5,
-        "days_target": 5,
-        "personalized": true
-      },
-      "patterns": {
-        "candle_signal": "neutral",
-        "chartscan_signal": "N/A",
-        "chartscan_confidence": null
-      },
-      "index": {
-        "membership": "EGX70",
-        "sentiment": "Neutral"
-      }
-    },
-    {
-      "ticker": "ADCI",
-      "run_date": "2026-12-29",
-      "recommendation": "Avoid",
-      "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 33.04,
-      "score_breakdown": {
-        "trend": 3.9,
-        "macd": 3.84,
-        "rsi": 9.0,
-        "volume": 0.0,
-        "adi": 0.0,
-        "support": 0.0,
-        "vwap": 1.6,
-        "volume_profile": 7.2,
-        "intraday": 7.5
-      },
-      "price": {
-        "current_egp": 210.94,
-        "current_usd": 3.8971,
-        "fair_value_egp": 235.8443,
-        "fair_value_method": "USD-Comparison (fallback)",
-        "undervalued": true
-      },
-      "technicals": {
-        "rsi": 35.1,
-        "adx": 38.81,
-        "mfi": 67.43,
-        "macd": -10.4798,
-        "macd_signal": -10.9743,
-        "macd_bullish": true,
-        "sma50": 241.8342,
-        "sma200": 234.6992,
-        "golden_cross": true,
-        "death_cross": false,
-        "bb_squeeze": false,
-        "regime": "trending_down"
-      },
-      "volume": {
-        "avg_3m": 7244.0,
-        "last_day": 3280.0,
-        "multiplier": 0.453
-      },
-      "support_resistance": {
-        "support": 194.4008,
-        "resistance": 211.4933,
-        "support_levels": [
-          {
-            "price": 204.67,
-            "strength": "Medium",
-            "touches": 2
-          }
-        ],
-        "resistance_levels": [
-          {
-            "price": 263.617,
-            "strength": "Strong",
-            "touches": 12
-          },
-          {
-            "price": 245.561,
-            "strength": "Strong",
-            "touches": 11
-          },
-          {
-            "price": 239.434,
-            "strength": "Strong",
-            "touches": 8
-          },
-          {
-            "price": 258.799,
-            "strength": "Strong",
-            "touches": 8
-          },
-          {
-            "price": 211.289,
-            "strength": "Strong",
-            "touches": 6
-          }
-        ]
-      },
-      "trade_plan": {
-        "entry_price": 211.289,
-        "entry_action": "BUY ON BREAKOUT",
-        "entry_source": "Breakout (Strong)",
-        "stop_loss": 202.837,
-        "tp1": 213.402,
-        "tp2": 215.515,
-        "tp3": 223.966,
-        "tp1_rr": 0.25,
-        "tp2_rr": 0.5,
-        "tp3_rr": 1.5
-      },
-      "ml": {
-        "signal": "Watch",
-        "confidence": 25.0,
-        "medium_price": 213.199,
-        "low_price": 192.19,
-        "high_price": 222.921
+        "medium_price": 6.812,
+        "low_price": 6.289,
+        "high_price": 7.032
       },
       "intraday": {
         "score": null,
@@ -6328,119 +6233,124 @@
         "chartscan_confidence": null
       },
       "index": {
-        "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "membership": "EGX70",
+        "sentiment": "Bullish"
       }
     },
     {
-      "ticker": "ICFC",
-      "run_date": "2026-12-29",
-      "recommendation": "Watch",
-      "recommendation_basis": "Score 59.6 < tradeable floor 60 — Buy shown as Watch",
-      "score": 59.6,
+      "ticker": "ADCI",
+      "run_date": "2026-12-30",
+      "recommendation": "Avoid",
+      "recommendation_basis": "Base=Avoid, ML=Watch",
+      "score": 44.26,
       "score_breakdown": {
-        "trend": 26.0,
-        "macd": 0.0,
+        "trend": 3.9,
+        "macd": 4.5,
         "rsi": 9.0,
-        "volume": 0.0,
-        "adi": 3.5,
+        "volume": 7.36,
+        "adi": 0.0,
         "support": 0.0,
-        "vwap": 6.4,
+        "vwap": 4.8,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 28.9,
-        "current_usd": 0.5403,
-        "fair_value_egp": 32.7732,
+        "current_egp": 221.43,
+        "current_usd": 3.8971,
+        "fair_value_egp": 235.8443,
         "fair_value_method": "USD-Comparison (fallback)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 57.18,
-        "adx": 11.78,
-        "mfi": 65.46,
-        "macd": 0.5946,
-        "macd_signal": 0.658,
-        "macd_bullish": false,
-        "sma50": 26.2192,
-        "sma200": 19.6323,
+        "rsi": 47.75,
+        "adx": 36.84,
+        "mfi": 67.43,
+        "macd": -8.6249,
+        "macd_signal": -10.3512,
+        "macd_bullish": true,
+        "sma50": 240.1982,
+        "sma200": 235.3663,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
-        "regime": "ranging"
+        "regime": "trending"
       },
       "volume": {
-        "avg_3m": 1018352.0,
-        "last_day": 627748.0,
-        "multiplier": 0.616
+        "avg_3m": 7244.0,
+        "last_day": 16950.0,
+        "multiplier": 2.34
       },
       "support_resistance": {
-        "support": 25.9,
-        "resistance": 28.9,
+        "support": 194.4008,
+        "resistance": 211.4933,
         "support_levels": [
           {
-            "price": 23.902,
-            "strength": "Strong",
-            "touches": 8
-          },
-          {
-            "price": 22.478,
-            "strength": "Strong",
-            "touches": 9
-          },
-          {
-            "price": 27.3,
-            "strength": "Strong",
-            "touches": 8
-          },
-          {
-            "price": 23.225,
-            "strength": "Strong",
-            "touches": 7
-          },
-          {
-            "price": 27.967,
+            "price": 221.028,
             "strength": "Strong",
             "touches": 6
+          },
+          {
+            "price": 211.289,
+            "strength": "Strong",
+            "touches": 5
+          },
+          {
+            "price": 204.67,
+            "strength": "Medium",
+            "touches": 2
+          },
+          {
+            "price": 217.261,
+            "strength": "Weak",
+            "touches": 1
           }
         ],
         "resistance_levels": [
           {
-            "price": 28.931,
+            "price": 245.561,
+            "strength": "Strong",
+            "touches": 11
+          },
+          {
+            "price": 239.434,
+            "strength": "Strong",
+            "touches": 8
+          },
+          {
+            "price": 258.799,
+            "strength": "Strong",
+            "touches": 8
+          },
+          {
+            "price": 266.632,
+            "strength": "Strong",
+            "touches": 7
+          },
+          {
+            "price": 252.782,
             "strength": "Strong",
             "touches": 6
-          },
-          {
-            "price": 29.48,
-            "strength": "Strong",
-            "touches": 3
-          },
-          {
-            "price": 31.0,
-            "strength": "Weak",
-            "touches": 1
           }
         ]
       },
       "trade_plan": {
-        "entry_price": 28.9,
-        "entry_action": "CHASE — NO CLEAN PULLBACK",
-        "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 27.368,
-        "tp1": 29.189,
-        "tp2": 29.478,
-        "tp3": 30.634,
+        "entry_price": 206.636,
+        "entry_action": "WAIT — SIGNIFICANT DIP REQUIRED",
+        "entry_source": "VP VA Low",
+        "stop_loss": 195.839,
+        "tp1": 208.702,
+        "tp2": 210.769,
+        "tp3": 219.034,
         "tp1_rr": 0.19,
         "tp2_rr": 0.38,
-        "tp3_rr": 1.13
+        "tp3_rr": 1.15
       },
       "ml": {
-        "signal": "Buy",
-        "confidence": 44.0,
-        "medium_price": 29.32,
-        "low_price": 27.094,
-        "high_price": 32.964
+        "signal": "Watch",
+        "confidence": 25.0,
+        "medium_price": 223.678,
+        "low_price": 201.148,
+        "high_price": 234.099
       },
       "intraday": {
         "score": null,
@@ -6464,43 +6374,169 @@
         "chartscan_confidence": null
       },
       "index": {
+        "membership": "UNINDEX",
+        "sentiment": "Bullish"
+      }
+    },
+    {
+      "ticker": "ICFC",
+      "run_date": "2026-12-30",
+      "recommendation": "Strong Buy",
+      "recommendation_basis": "All 2 active methods agree Buy: Base, ML [EGX70 Bullish]; entry: CHASE — NO CLEAN PULLBACK (Fallback (no clean setup)) — chase/wait risk, direction kept",
+      "score": 62.7,
+      "score_breakdown": {
+        "trend": 26.0,
+        "macd": 5.2,
+        "rsi": 9.0,
+        "volume": 0.0,
+        "adi": 3.5,
+        "support": 0.0,
+        "vwap": 5.2,
+        "volume_profile": 6.3,
+        "intraday": 7.5
+      },
+      "price": {
+        "current_egp": 30.13,
+        "current_usd": 0.5403,
+        "fair_value_egp": 32.7732,
+        "fair_value_method": "USD-Comparison (fallback)",
+        "undervalued": true
+      },
+      "technicals": {
+        "rsi": 61.64,
+        "adx": 12.21,
+        "mfi": 65.46,
+        "macd": 0.7833,
+        "macd_signal": 0.6932,
+        "macd_bullish": true,
+        "sma50": 26.5362,
+        "sma200": 19.7805,
+        "golden_cross": true,
+        "death_cross": false,
+        "bb_squeeze": false,
+        "regime": "transitioning"
+      },
+      "volume": {
+        "avg_3m": 1018352.0,
+        "last_day": 929478.0,
+        "multiplier": 0.913
+      },
+      "support_resistance": {
+        "support": 25.9,
+        "resistance": 28.9,
+        "support_levels": [
+          {
+            "price": 23.902,
+            "strength": "Strong",
+            "touches": 8
+          },
+          {
+            "price": 27.3,
+            "strength": "Strong",
+            "touches": 8
+          },
+          {
+            "price": 28.931,
+            "strength": "Strong",
+            "touches": 6
+          },
+          {
+            "price": 23.225,
+            "strength": "Strong",
+            "touches": 7
+          },
+          {
+            "price": 26.067,
+            "strength": "Strong",
+            "touches": 4
+          }
+        ],
+        "resistance_levels": [
+          {
+            "price": 31.0,
+            "strength": "Medium",
+            "touches": 2
+          }
+        ]
+      },
+      "trade_plan": {
+        "entry_price": 30.13,
+        "entry_action": "CHASE — NO CLEAN PULLBACK",
+        "entry_source": "Fallback (no clean setup)",
+        "stop_loss": 28.354,
+        "tp1": 30.431,
+        "tp2": 30.733,
+        "tp3": 31.938,
+        "tp1_rr": 0.17,
+        "tp2_rr": 0.34,
+        "tp3_rr": 1.02
+      },
+      "ml": {
+        "signal": "Buy",
+        "confidence": 48.0,
+        "medium_price": 30.62,
+        "low_price": 28.249,
+        "high_price": 34.374
+      },
+      "intraday": {
+        "score": null,
+        "volume_skew": null,
+        "momentum": null,
+        "vwap_score": null,
+        "ad_signal": null,
+        "ad_score": null
+      },
+      "holding": {
+        "label": "2-6 days (Quick Exit)",
+        "exit_strategy": "quick_exit",
+        "days_min": 2,
+        "days_max": 6,
+        "days_target": 6,
+        "personalized": true
+      },
+      "patterns": {
+        "candle_signal": "neutral",
+        "chartscan_signal": "N/A",
+        "chartscan_confidence": null
+      },
+      "index": {
         "membership": "EGX70",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     },
     {
       "ticker": "ORAS",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Watch",
-      "score": 43.74,
+      "score": 41.89,
       "score_breakdown": {
-        "trend": 10.23,
-        "macd": 5.02,
+        "trend": 9.82,
+        "macd": 5.17,
         "rsi": 9.0,
         "volume": 0.0,
         "adi": 0.0,
         "support": 0.0,
-        "vwap": 4.8,
+        "vwap": 3.2,
         "volume_profile": 7.2,
         "intraday": 7.5
       },
       "price": {
-        "current_egp": 740.8,
+        "current_egp": 730.0,
         "current_usd": 1.3184,
         "fair_value_egp": 109.4514,
         "fair_value_method": "Blended (Graham+PE)",
         "undervalued": true
       },
       "technicals": {
-        "rsi": 49.22,
-        "adx": 22.93,
+        "rsi": 45.84,
+        "adx": 20.12,
         "mfi": 33.34,
-        "macd": -14.7252,
-        "macd_signal": -19.9549,
+        "macd": -12.3636,
+        "macd_signal": -17.4197,
         "macd_bullish": true,
-        "sma50": 775.0246,
-        "sma200": 719.7045,
+        "sma50": 769.6736,
+        "sma200": 722.3148,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -6508,7 +6544,7 @@
       },
       "volume": {
         "avg_3m": null,
-        "last_day": 159659.0,
+        "last_day": 183781.0,
         "multiplier": null
       },
       "support_resistance": {
@@ -6518,13 +6554,13 @@
         "resistance_levels": []
       },
       "trade_plan": {
-        "entry_price": 740.8,
+        "entry_price": 730.0,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 632.482,
-        "tp1": 748.208,
-        "tp2": 755.616,
-        "tp3": 785.248,
+        "stop_loss": 623.928,
+        "tp1": 737.3,
+        "tp2": 744.6,
+        "tp3": 773.8,
         "tp1_rr": 0.07,
         "tp2_rr": 0.14,
         "tp3_rr": 0.41
@@ -6564,12 +6600,12 @@
     },
     {
       "ticker": "MBEG",
-      "run_date": "2026-12-29",
+      "run_date": "2026-12-30",
       "recommendation": "Avoid",
       "recommendation_basis": "Base=Avoid, ML=Avoid",
-      "score": 43.08,
+      "score": 43.02,
       "score_breakdown": {
-        "trend": 16.93,
+        "trend": 16.87,
         "macd": 0.0,
         "rsi": 9.0,
         "volume": 0.0,
@@ -6588,13 +6624,13 @@
       },
       "technicals": {
         "rsi": 48.07,
-        "adx": 20.92,
+        "adx": 19.53,
         "mfi": 66.35,
-        "macd": 0.0485,
-        "macd_signal": 0.0907,
+        "macd": 0.0252,
+        "macd_signal": 0.069,
         "macd_bullish": false,
-        "sma50": 5.3852,
-        "sma200": 4.9688,
+        "sma50": 5.3812,
+        "sma200": 4.9835,
         "golden_cross": true,
         "death_cross": false,
         "bb_squeeze": false,
@@ -6602,8 +6638,8 @@
       },
       "volume": {
         "avg_3m": 5165854.0,
-        "last_day": 970822.0,
-        "multiplier": 0.188
+        "last_day": 1511291.0,
+        "multiplier": 0.293
       },
       "support_resistance": {
         "support": 5.51,
@@ -6615,17 +6651,17 @@
             "touches": 5
           },
           {
+            "price": 5.51,
+            "strength": "Strong",
+            "touches": 4
+          },
+          {
             "price": 4.96,
             "strength": "Strong",
             "touches": 4
           },
           {
             "price": 4.315,
-            "strength": "Strong",
-            "touches": 3
-          },
-          {
-            "price": 5.51,
             "strength": "Strong",
             "touches": 3
           },
@@ -6639,7 +6675,7 @@
           {
             "price": 5.692,
             "strength": "Strong",
-            "touches": 7
+            "touches": 6
           },
           {
             "price": 6.757,
@@ -6667,20 +6703,20 @@
         "entry_price": 5.59,
         "entry_action": "CHASE — NO CLEAN PULLBACK",
         "entry_source": "Fallback (no clean setup)",
-        "stop_loss": 5.244,
+        "stop_loss": 5.229,
         "tp1": 5.646,
         "tp2": 5.702,
         "tp3": 5.925,
-        "tp1_rr": 0.16,
-        "tp2_rr": 0.32,
-        "tp3_rr": 0.97
+        "tp1_rr": 0.15,
+        "tp2_rr": 0.31,
+        "tp3_rr": 0.93
       },
       "ml": {
         "signal": "Avoid",
-        "confidence": 18.0,
-        "medium_price": 5.598,
-        "low_price": 5.113,
-        "high_price": 6.7
+        "confidence": 15.0,
+        "medium_price": 5.586,
+        "low_price": 5.115,
+        "high_price": 6.771
       },
       "intraday": {
         "score": null,
@@ -6705,7 +6741,7 @@
       },
       "index": {
         "membership": "UNINDEX",
-        "sentiment": "Neutral"
+        "sentiment": "Bullish"
       }
     }
   ]
